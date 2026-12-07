@@ -82,9 +82,8 @@ CIVORYNTH seeks to approach licensing consistently with honesty, fairness, trust
 
 The organisation aims to avoid plagiarism, unauthorised use, deceptive attribution, and violations of licence conditions.
 
-These principles reflect CIVORYNTH's commitment to Islamic ethical values. This policy does not claim religious authority or scholarly endorsement.
-
-Questions requiring Islamic legal judgement should be referred to qualified scholars.
+> [!WARNING]
+> Publicly accessible material is not automatically free to copy, modify, or redistribute. Contributors must check applicable licences, permissions, attribution requirements, and usage conditions before using third-party material.
 
 ## 10. Review and Amendments
 
