@@ -164,7 +164,7 @@ Serious or repeated violations may result in moderation or restrictions on parti
 
 ## 7. Ethical and Responsible Contributions
 
-CIVORYNTH seeks to promote work consistent with honesty, fairness, trustworthiness, responsibility, and the avoidance of harm.
+CIVORYNTH promotes contributions based on honesty, fairness, trustworthiness, responsibility, and the avoidance of harm.
 
 Contributors should:
 
@@ -176,7 +176,8 @@ Contributors should:
 - Avoid misleading claims about a project's capabilities.
 - Consider the potential consequences of their work.
 
-CIVORYNTH does not claim religious authority. Questions requiring Islamic legal judgement should be referred to qualified scholars.
+> [!IMPORTANT]
+> All contributions should respect the rights, privacy, safety, and legitimate interests of others. Contributors are expected to act honestly and responsibly.
 
 ## 8. Security and Responsible Disclosure
 
