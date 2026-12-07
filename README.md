@@ -87,6 +87,14 @@ You can help CIVORYNTH grow by exploring its repositories, sharing constructive 
 
 Please read the [Contributing Guidelines](CONTRIBUTING.md) before submitting contributions.
 
+## Project Proposals
+
+Have an idea for a new CIVORYNTH project or an improvement to an existing one?
+
+Use the [Project Proposal Template](PROJECT_PROPOSAL_TEMPLATE.md) to prepare and submit a proposal for consideration.
+
+Submitting a proposal does not automatically mean it will be approved or developed.
+
 ## Our commitment
 
 CIVORYNTH is being built step by step.
