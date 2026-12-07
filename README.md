@@ -6,6 +6,8 @@
 
 We believe useful ideas should be developed responsibly, knowledge should be shared, and meaningful progress should come through collaboration.
 
+---
+
 ## About CIVORYNTH
 
 Our aim is to create an open ecosystem where people can learn, contribute, develop practical solutions, and improve existing ideas.
@@ -23,27 +25,26 @@ Our focus will evolve as projects develop and community needs become clearer.
 
 ## Our principles
 
-CIVORYNTH is guided by:
+CIVORYNTH is guided by the following principles:
 
-- Openness and transparency.
-- Honesty and integrity.
-- Fairness and respect.
-- Beneficial and responsible work.
-- Accessibility and inclusion.
-- Privacy and accountability.
-- Long-term sustainability.
-
-We also seek to conduct our work consistently with Islamic ethical values, including trustworthiness, fairness, responsibility, and the avoidance of harm.
-
-CIVORYNTH does not claim religious authority or scholarly endorsement.
+- **Openness and transparency**
+- **Honesty and integrity**
+- **Fairness and respect**
+- **Beneficial and responsible work**
+- **Accessibility and inclusion**
+- **Privacy and accountability**
+- **Long-term sustainability**
 
 ## Our governance
 
-CIVORYNTH begins with a hybrid governance model.
+CIVORYNTH begins with a **hybrid governance model**.
 
 The founder initially coordinates the organisation and its development. As the community grows, we aim to expand participation, encourage shared responsibility, and develop increasingly community-led decision-making.
 
 Our governance approach is documented and may evolve as the organisation matures.
+
+> [!IMPORTANT]
+> CIVORYNTH is currently in its initial development stage. Future community governance arrangements will be introduced through documented decisions rather than assumed to already exist.
 
 ## Community and collaboration
 
@@ -83,7 +84,13 @@ We prioritise useful work, responsible development, clear documentation, and sus
 
 ## Get involved
 
-You can help CIVORYNTH grow by exploring its repositories, sharing constructive feedback, proposing ideas, and contributing to suitable projects.
+You can help CIVORYNTH grow by:
+
+- Exploring its repositories.
+- Sharing constructive feedback.
+- Proposing useful ideas.
+- Contributing to suitable projects.
+- Helping improve existing work.
 
 Please read the [Contributing Guidelines](CONTRIBUTING.md) before submitting contributions.
 
@@ -91,9 +98,10 @@ Please read the [Contributing Guidelines](CONTRIBUTING.md) before submitting con
 
 Have an idea for a new CIVORYNTH project or an improvement to an existing one?
 
-Use the [Project Proposal Template](PROJECT_PROPOSAL_TEMPLATE.md) to prepare and submit a proposal for consideration.
+Use the **[Project Proposal Template](PROJECT_PROPOSAL_TEMPLATE.md)** to prepare and submit a proposal for consideration.
 
-Submitting a proposal does not automatically mean it will be approved or developed.
+> [!IMPORTANT]
+> Submitting a proposal does not automatically mean it will be approved, funded, or developed. All proposals are subject to consideration and available resources.
 
 ## Our commitment
 
