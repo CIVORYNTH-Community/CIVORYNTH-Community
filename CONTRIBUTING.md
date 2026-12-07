@@ -1,0 +1,198 @@
+# CIVORYNTH Contribution Guidelines
+
+**Organisation:** CIVORYNTH  
+**Document:** Contribution Guidelines  
+**Version:** 1.0  
+**Status:** Initial guidelines
+
+## 1. Welcome
+
+CIVORYNTH welcomes people who want to contribute to useful, open, and beneficial projects.
+
+Contributions are not limited to software development. People can participate through writing, research, testing, translation, accessibility improvements, feedback, documentation, and other constructive activities.
+
+We value the quality, responsibility, and usefulness of contributions rather than a person's experience level alone.
+
+## 2. Ways to Contribute
+
+Community members may contribute in several ways.
+
+### 2.1 Software and Development
+
+- Developing new features.
+- Fixing bugs and technical issues.
+- Improving existing code.
+- Reviewing proposed changes.
+- Testing software and reporting problems.
+
+### 2.2 Documentation and Writing
+
+- Writing guides and tutorials.
+- Improving project documentation.
+- Correcting unclear explanations.
+- Creating educational resources.
+- Reviewing written materials.
+
+### 2.3 Research and Knowledge
+
+- Conducting research.
+- Reviewing relevant sources.
+- Preparing summaries and reports.
+- Identifying useful technologies and approaches.
+- Sharing knowledge that supports project development.
+
+### 2.4 Design and Accessibility
+
+- Suggesting interface improvements.
+- Reviewing usability.
+- Improving accessibility.
+- Creating visual resources.
+- Identifying barriers that prevent people from using projects.
+
+### 2.5 Testing and Feedback
+
+- Testing applications and tools.
+- Reporting bugs.
+- Suggesting improvements.
+- Reviewing project behaviour.
+- Providing constructive feedback.
+
+### 2.6 Translation and Community Support
+
+- Translating documentation.
+- Improving language clarity.
+- Helping new contributors understand projects.
+- Participating in discussions.
+- Supporting constructive community activities.
+
+## 3. Getting Started
+
+People interested in contributing should:
+
+1. Explore CIVORYNTH and its public repositories.
+2. Read the relevant project's README and documentation.
+3. Review its contribution instructions, if available.
+4. Identify an issue, improvement, or useful task.
+5. Discuss larger changes before beginning work.
+6. Submit contributions through the appropriate project workflow.
+
+Beginners are welcome. Contributors should choose tasks that match their current abilities and seek clarification when necessary.
+
+## 4. Proposing Ideas and Projects
+
+Community members may suggest new projects, features, or improvements.
+
+Proposals should explain:
+
+- The problem or need being addressed.
+- The proposed solution.
+- Who may benefit.
+- Potential limitations or risks.
+- Resources or skills that may be required.
+
+Substantial proposals should be discussed before significant development begins.
+
+Submitting an idea does not guarantee that it will be accepted or implemented.
+
+## 5. Submitting Contributions
+
+Contributors should:
+
+- Make changes relevant to the project's purpose.
+- Explain what their contribution changes or improves.
+- Follow the project's existing conventions where practical.
+- Include appropriate documentation when necessary.
+- Test changes where possible.
+- Avoid introducing unnecessary complexity.
+- Communicate limitations or known problems honestly.
+
+For software contributions, pull requests should include a clear description of the changes and relevant testing information.
+
+## 6. Code of Conduct
+
+Everyone participating in CIVORYNTH activities is expected to:
+
+- Treat others respectfully.
+- Communicate honestly and constructively.
+- Avoid harassment, discrimination, intimidation, and personal attacks.
+- Respect different levels of experience and knowledge.
+- Accept constructive criticism.
+- Disagree without hostility.
+- Respect privacy and confidentiality.
+- Avoid deliberately harmful or misleading contributions.
+
+Serious or repeated violations may result in moderation or restrictions on participation.
+
+## 7. Ethical and Responsible Contributions
+
+CIVORYNTH seeks to promote work consistent with honesty, fairness, trustworthiness, responsibility, and the avoidance of harm.
+
+Contributors should:
+
+- Respect intellectual property and applicable licences.
+- Avoid submitting copied work without appropriate permission and attribution.
+- Respect user privacy.
+- Avoid introducing malicious or harmful functionality.
+- Communicate conflicts of interest where relevant.
+- Avoid misleading claims about a project's capabilities.
+- Consider the potential consequences of their work.
+
+CIVORYNTH does not claim religious authority. Questions requiring Islamic legal judgement should be referred to qualified scholars.
+
+## 8. Security and Responsible Disclosure
+
+Security vulnerabilities should not be publicly exposed before they can be responsibly addressed.
+
+Contributors should avoid publishing passwords, access tokens, private keys, personal information, or other sensitive data.
+
+Security concerns should be reported privately through an appropriate contact channel when one is established.
+
+Until such a channel is available, contributors should avoid placing sensitive details in public issues or discussions.
+
+## 9. Reviews and Acceptance
+
+Contributions may be reviewed before acceptance.
+
+Reviews may consider:
+
+- Relevance to the project's objectives.
+- Quality and correctness.
+- Security and privacy implications.
+- Accessibility and usability.
+- Documentation and testing.
+- Licensing and attribution.
+- Compatibility with project principles.
+
+A contribution may be accepted, declined, or returned for revision.
+
+Review decisions should be communicated respectfully and with appropriate explanations.
+
+## 10. Recognition and Attribution
+
+CIVORYNTH values the efforts of its contributors.
+
+Where appropriate, contributors should receive recognition for meaningful work.
+
+Contributors should retain the rights they hold under applicable law and the relevant project licence. Contributions must follow the licensing terms established by the individual project.
+
+## 11. Project-Specific Guidelines
+
+Individual CIVORYNTH projects may establish additional contribution instructions.
+
+These may include development environments, coding conventions, testing procedures, documentation requirements, security practices, and review workflows.
+
+Project-specific instructions should remain consistent with CIVORYNTH's organisational principles.
+
+## 12. Current Status and Future Development
+
+These are the initial contribution guidelines for CIVORYNTH.
+
+As the organisation grows, additional procedures may be introduced to support contributors, maintainers, project teams, and community participation.
+
+Changes to these guidelines should be documented and communicated.
+
+---
+
+**CIVORYNTH**
+
+*Explore. Create. Improve.*
