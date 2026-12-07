@@ -634,8 +634,14 @@ Explain how the project aligns with CIVORYNTH's principles:
 - Avoidance of unnecessary harm.
 - Respect for intellectual property.
 - Respect for privacy.
+- Accountability and transparency.
 
-CIVORYNTH seeks to operate consistently with Islamic ethical values, but does not claim religious authority. Questions requiring Islamic legal judgement should be referred to qualified scholars.
+> [!IMPORTANT]
+> Explain any ethical concerns, potential negative consequences, or conflicts with CIVORYNTH's organisational principles. Identify practical measures that could reduce these concerns.
+
+**Ethical considerations:**
+
+[Explain the project's alignment and any concerns.]
 
 **Ethical considerations:**
 
