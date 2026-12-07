@@ -80,19 +80,58 @@ Beginners are welcome. Contributors should choose tasks that match their current
 
 ## 4. Proposing Ideas and Projects
 
-Community members may suggest new projects, features, or improvements.
+Community members may suggest new projects, features, improvements, and other initiatives that align with CIVORYNTH's mission.
 
-Proposals should explain:
+### 4.1 Suggesting improvements
+
+Small suggestions and improvements may be raised through the appropriate project discussion or contribution channel.
+
+Please explain:
+
+- What could be improved.
+- Why the improvement would be useful.
+- Who may benefit.
+- Any relevant limitations or concerns.
+
+### 4.2 Proposing new projects
+
+Substantial proposals for new projects or initiatives should use the [CIVORYNTH Project Proposal Template](PROJECT_PROPOSAL_TEMPLATE.md).
+
+The template helps proposers document:
 
 - The problem or need being addressed.
-- The proposed solution.
-- Who may benefit.
-- Potential limitations or risks.
-- Resources or skills that may be required.
+- The proposed solution and intended beneficiaries.
+- Existing alternatives and supporting evidence.
+- Technical feasibility and required resources.
+- Privacy, security, accessibility, and ethical considerations.
+- Licensing and intellectual property.
+- Development plans, risks, and maintenance responsibilities.
 
-Substantial proposals should be discussed before significant development begins.
+Proposals should provide accurate information. Unknown details should be identified rather than guessed.
 
-Submitting an idea does not guarantee that it will be accepted or implemented.
+### 4.3 Review and consideration
+
+Proposals may be reviewed according to CIVORYNTH's Governance Policy and relevant organisational principles.
+
+A proposal may be:
+
+- Accepted for further planning.
+- Approved for development.
+- Returned for revision.
+- Deferred until circumstances or resources improve.
+- Declined.
+
+The proposer may be asked to clarify information or revise parts of the proposal.
+
+Submitting a proposal does not guarantee acceptance, funding, development, publication, or long-term maintenance.
+
+Proposal outcomes and significant decisions should be documented and communicated appropriately.
+
+### 4.4 Important distinction
+
+A project proposal is a request for consideration. It is not an approved project, a development commitment, or confirmation that resources are available.
+
+Only an actual documented decision should be represented as approval.
 
 ## 5. Submitting Contributions
 
