@@ -3,8 +3,7 @@
 **Organisation:** CIVORYNTH  
 **Document:** Project Proposal Template  
 **Version:** 1.0  
-**Status:** Initial template  
-**Last updated:** December 2026
+**Status:** Initial template
 
 ---
 
@@ -12,40 +11,193 @@
 
 This template provides a consistent structure for proposing, evaluating, planning, and documenting projects within CIVORYNTH.
 
-It is intended to help the founder, contributors, and future community participants assess whether a proposed project addresses a genuine need, offers meaningful value, can be developed responsibly, and can realistically be maintained.
+It helps assess whether a proposed project addresses a genuine need, offers meaningful value, can be developed responsibly, and can realistically be maintained.
 
-Proposals may concern new software applications, existing project improvements, educational resources, research initiatives, community tools, or other activities consistent with CIVORYNTH's mission.
+It may be used for software applications, improvements to existing projects, educational resources, research initiatives, community tools, and other activities consistent with CIVORYNTH's mission.
 
-### Instructions for completing this template
+### Instructions
 
-- Replace the instructional text and placeholders with information relevant to the proposed project.
+- Replace instructional text and placeholders with information relevant to the proposed project.
 - Complete all sections marked **Required**.
-- Complete optional sections when they are relevant.
+- Complete optional sections when relevant.
 - If information is unknown, state that it is unknown rather than inventing an answer.
-- Keep the proposal proportionate to the project's size and complexity.
 - Provide evidence and references where useful.
 - Do not include passwords, access tokens, private information, or confidential security details.
 - A proposal is a request for consideration, not an approval or commitment to develop the project.
 
-A proposal may be revised during evaluation.
+---
+
+# Table of Contents
+
+## Main sections
+
+1. [Proposal Information](#1-proposal-information)
+2. [Executive Summary](#2-executive-summary)
+3. [Problem and Opportunity](#3-problem-and-opportunity)
+4. [Intended Users and Beneficiaries](#4-intended-users-and-beneficiaries)
+5. [Proposed Solution](#5-proposed-solution)
+6. [Project Scope and Boundaries](#6-project-scope-and-boundaries)
+7. [Technical Feasibility and Architecture](#7-technical-feasibility-and-architecture)
+8. [Data, Privacy, and Security](#8-data-privacy-and-security)
+9. [Safety, Ethics, and Responsible Use](#9-safety-ethics-and-responsible-use)
+10. [Licensing and Intellectual Property](#10-licensing-and-intellectual-property)
+11. [Resources and Development Capacity](#11-resources-and-development-capacity)
+12. [Development Plan](#12-development-plan)
+13. [Maintenance and Long-Term Responsibility](#13-maintenance-and-long-term-responsibility)
+14. [Risks and Mitigation](#14-risks-and-mitigation)
+15. [Expected Benefits and Impact](#15-expected-benefits-and-impact)
+16. [Alternatives and Recommendation](#16-alternatives-and-recommendation)
+17. [Supporting Material](#17-supporting-material)
+18. [Final Proposal Checklist](#18-final-proposal-checklist)
+19. [Review and Decision Record](#19-review-and-decision-record)
+20. [Proposal History](#20-proposal-history)
+
+## Detailed navigation
+
+<details>
+<summary>Sections 1–5: Proposal and solution</summary>
+
+**1. Proposal Information**
+- [1.1 Project name](#11-project-name)
+- [1.2 Short description](#12-short-description)
+- [1.3 Proposal identification](#13-proposal-identification)
+- [1.4 Proposer information](#14-proposer-information)
+- [1.5 Proposal classification](#15-proposal-classification)
+- [1.6 Proposal status](#16-proposal-status)
+
+**2. Executive Summary**
+
+**3. Problem and Opportunity**
+- [3.1 Problem statement](#31-problem-statement)
+- [3.2 Evidence and research](#32-evidence-and-research)
+- [3.3 Existing solutions](#33-existing-solutions)
+- [3.4 Why a new CIVORYNTH project may be justified](#34-why-a-new-civorynth-project-may-be-justified)
+
+**4. Intended Users and Beneficiaries**
+- [4.1 Primary audience](#41-primary-audience)
+- [4.2 Secondary audience](#42-secondary-audience)
+- [4.3 User needs](#43-user-needs)
+- [4.4 Accessibility and inclusion](#44-accessibility-and-inclusion)
+
+**5. Proposed Solution**
+- [5.1 Solution description](#51-solution-description)
+- [5.2 Core functionality](#52-core-functionality)
+- [5.3 Additional functionality](#53-additional-functionality)
+- [5.4 User experience](#54-user-experience)
+- [5.5 Online and offline behaviour](#55-online-and-offline-behaviour)
+
+</details>
+
+<details>
+<summary>Sections 6–10: Scope, technology, responsibility, and licensing</summary>
+
+**6. Project Scope and Boundaries**
+- [6.1 Initial scope](#61-initial-scope)
+- [6.2 Excluded functionality](#62-excluded-functionality)
+- [6.3 Future possibilities](#63-future-possibilities)
+- [6.4 Scope limitations](#64-scope-limitations)
+
+**7. Technical Feasibility and Architecture**
+- [7.1 Proposed platforms](#71-proposed-platforms)
+- [7.2 Proposed technologies](#72-proposed-technologies)
+- [7.3 Architecture](#73-architecture)
+- [7.4 Compatibility requirements](#74-compatibility-requirements)
+- [7.5 Technical uncertainties](#75-technical-uncertainties)
+
+**8. Data, Privacy, and Security**
+- [8.1 Data collection](#81-data-collection)
+- [8.2 Data minimisation](#82-data-minimisation)
+- [8.3 Privacy](#83-privacy)
+- [8.4 Security](#84-security)
+- [8.5 Data retention and deletion](#85-data-retention-and-deletion)
+
+**9. Safety, Ethics, and Responsible Use**
+- [9.1 Potential harm](#91-potential-harm)
+- [9.2 Risk reduction](#92-risk-reduction)
+- [9.3 Ethical alignment](#93-ethical-alignment)
+- [9.4 Conflicts of interest](#94-conflicts-of-interest)
+
+**10. Licensing and Intellectual Property**
+- [10.1 Proposed project licence](#101-proposed-project-licence)
+- [10.2 Third-party materials](#102-third-party-materials)
+- [10.3 Ownership and attribution](#103-ownership-and-attribution)
+
+</details>
+
+<details>
+<summary>Sections 11–15: Resources, development, maintenance, and impact</summary>
+
+**11. Resources and Development Capacity**
+- [11.1 Required skills](#111-required-skills)
+- [11.2 Development resources](#112-development-resources)
+- [11.3 Financial requirements](#113-financial-requirements)
+- [11.4 Development capacity](#114-development-capacity)
+
+**12. Development Plan**
+- [12.1 Proposed development phases](#121-proposed-development-phases)
+- [12.2 Initial milestone](#122-initial-milestone)
+- [12.3 Testing strategy](#123-testing-strategy)
+- [12.4 Completion criteria](#124-completion-criteria)
+
+**13. Maintenance and Long-Term Responsibility**
+- [13.1 Maintenance requirements](#131-maintenance-requirements)
+- [13.2 Responsible parties](#132-responsible-parties)
+- [13.3 Long-term viability](#133-long-term-viability)
+- [13.4 Discontinuation and handover](#134-discontinuation-and-handover)
+
+**14. Risks and Mitigation**
+
+**15. Expected Benefits and Impact**
+- [15.1 Expected benefits](#151-expected-benefits)
+- [15.2 Measuring usefulness](#152-measuring-usefulness)
+- [15.3 Potential limitations of impact](#153-potential-limitations-of-impact)
+
+</details>
+
+<details>
+<summary>Sections 16–20: Alternatives, submission, and review</summary>
+
+**16. Alternatives and Recommendation**
+
+**17. Supporting Material**
+
+**18. Final Proposal Checklist**
+- [Problem and purpose](#problem-and-purpose)
+- [Scope and feasibility](#scope-and-feasibility)
+- [Responsibility](#responsibility)
+- [Documentation](#documentation)
+
+**19. Review and Decision Record**
+- [19.1 Initial review](#191-initial-review)
+- [19.2 Evaluation](#192-evaluation)
+- [19.3 Review findings](#193-review-findings)
+- [19.4 Decision](#194-decision)
+- [19.5 Approval conditions](#195-approval-conditions)
+- [19.6 Next steps](#196-next-steps)
+
+**20. Proposal History**
+
+</details>
+
+[Important Notice](#important-notice) · [Return to the beginning](#civorynth-project-proposal-template)
 
 ---
 
 # 1. Proposal Information
 
-### 1.1 Project name
+## 1.1 Project name
 
 **Required**
 
 [Proposed project name]
 
-### 1.2 Short description
+## 1.2 Short description
 
 **Required**
 
 [Describe the project in two to five sentences. Explain what it is, what it does, and why it may be useful.]
 
-### 1.3 Proposal identification
+## 1.3 Proposal identification
 
 **Optional**
 
@@ -53,7 +205,7 @@ A proposal may be revised during evaluation.
 - Proposed repository: [Repository name, if known]
 - Related proposal or project: [Link or reference, if applicable]
 
-### 1.4 Proposer information
+## 1.4 Proposer information
 
 **Required**
 
@@ -63,7 +215,7 @@ A proposal may be revised during evaluation.
 
 Do not include unnecessary personal information.
 
-### 1.5 Proposal classification
+## 1.5 Proposal classification
 
 **Required**
 
@@ -79,13 +231,13 @@ Choose the most appropriate category:
 - [ ] Documentation or knowledge project
 - [ ] Other: [Specify]
 
-### 1.6 Proposal status
+## 1.6 Proposal status
 
 **Required**
 
 Initial status: **Proposed**
 
-Possible statuses during the evaluation process:
+Possible statuses during evaluation:
 
 - Proposed
 - Under review
@@ -99,6 +251,8 @@ Possible statuses during the evaluation process:
 - Cancelled
 
 A status must reflect an actual decision. Submission alone does not constitute approval.
+
+[↑ Back to Table of Contents](#table-of-contents)
 
 ---
 
@@ -120,6 +274,8 @@ Include:
 **Summary:**
 
 [Write the executive summary here.]
+
+[↑ Back to Table of Contents](#table-of-contents)
 
 ---
 
@@ -200,6 +356,8 @@ Consider whether:
 
 [Explain the reasoning.]
 
+[↑ Back to Table of Contents](#table-of-contents)
+
 ---
 
 # 4. Intended Users and Beneficiaries
@@ -273,6 +431,8 @@ Consider:
 **Accessibility considerations:**
 
 [Describe the planned approach.]
+
+[↑ Back to Table of Contents](#table-of-contents)
 
 ---
 
@@ -349,6 +509,8 @@ Explain which features require internet access and which should work offline.
 
 Do not promise offline functionality unless the technical design can support it.
 
+[↑ Back to Table of Contents](#table-of-contents)
+
 ---
 
 # 6. Project Scope and Boundaries
@@ -404,6 +566,8 @@ Examples:
 **Limitations:**
 
 [Describe known limitations.]
+
+[↑ Back to Table of Contents](#table-of-contents)
 
 ---
 
@@ -494,6 +658,8 @@ List technical questions that need investigation before substantial development 
 | Uncertainty | Why it matters | How it could be investigated |
 |---|---|---|
 | [Question] | [Impact] | [Research or test] |
+
+[↑ Back to Table of Contents](#table-of-contents)
 
 ---
 
@@ -587,6 +753,8 @@ Explain:
 
 [Describe the approach.]
 
+[↑ Back to Table of Contents](#table-of-contents)
+
 ---
 
 # 9. Safety, Ethics, and Responsible Use
@@ -643,10 +811,6 @@ Explain how the project aligns with CIVORYNTH's principles:
 
 [Explain the project's alignment and any concerns.]
 
-**Ethical considerations:**
-
-[Explain the project's alignment and any concerns.]
-
 ## 9.4 Conflicts of interest
 
 **Required**
@@ -656,6 +820,8 @@ Disclose any relevant personal, organisational, or financial interests that coul
 **Declaration:**
 
 [State any relevant conflicts, or write "None identified".]
+
+[↑ Back to Table of Contents](#table-of-contents)
 
 ---
 
@@ -709,6 +875,8 @@ Explain:
 **Ownership and attribution considerations:**
 
 [Describe the arrangements.]
+
+[↑ Back to Table of Contents](#table-of-contents)
 
 ---
 
@@ -782,6 +950,8 @@ Explain whether the project can realistically be developed with the currently av
 
 A project should not be approved for immediate development solely because its idea is attractive.
 
+[↑ Back to Table of Contents](#table-of-contents)
+
 ---
 
 # 12. Development Plan
@@ -851,6 +1021,8 @@ Examples:
 
 [Write measurable criteria.]
 
+[↑ Back to Table of Contents](#table-of-contents)
+
 ---
 
 # 13. Maintenance and Long-Term Responsibility
@@ -913,6 +1085,8 @@ Consider:
 
 [Describe the approach.]
 
+[↑ Back to Table of Contents](#table-of-contents)
+
 ---
 
 # 14. Risks and Mitigation
@@ -941,6 +1115,8 @@ Consider risks involving:
 - Reputational harm.
 
 Risks should be reassessed when important project assumptions change.
+
+[↑ Back to Table of Contents](#table-of-contents)
 
 ---
 
@@ -981,6 +1157,8 @@ Explain what the project cannot reasonably promise or solve.
 
 [Describe limitations.]
 
+[↑ Back to Table of Contents](#table-of-contents)
+
 ---
 
 # 16. Alternatives and Recommendation
@@ -1006,6 +1184,8 @@ Possible alternatives:
 **Proposer's recommendation:**
 
 [Explain which approach is recommended and why.]
+
+[↑ Back to Table of Contents](#table-of-contents)
 
 ---
 
@@ -1033,6 +1213,8 @@ Examples:
 [Add references.]
 
 Ensure that shared materials can legally and appropriately be distributed.
+
+[↑ Back to Table of Contents](#table-of-contents)
 
 ---
 
@@ -1073,6 +1255,8 @@ Before submitting, review the following.
 - [ ] Supporting references are provided where useful.
 - [ ] No confidential information has been included.
 - [ ] The proposal is ready for review.
+
+[↑ Back to Table of Contents](#table-of-contents)
 
 ---
 
@@ -1167,6 +1351,8 @@ Examples:
 
 Dates should only be included when they are realistic and agreed upon.
 
+[↑ Back to Table of Contents](#table-of-contents)
+
 ---
 
 # 20. Proposal History
@@ -1176,6 +1362,8 @@ Record significant changes and decisions.
 | Version | Date | Author or responsible person | Description |
 |---|---|---|---|
 | 1.0 | [YYYY-MM-DD] | [Name or role] | Initial proposal |
+
+[↑ Back to Table of Contents](#table-of-contents)
 
 ---
 
