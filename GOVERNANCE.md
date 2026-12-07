@@ -136,11 +136,12 @@ Serious conduct concerns should be handled with appropriate care and in accordan
 
 ## 8. Ethical responsibilities
 
-CIVORYNTH seeks to operate consistently with Islamic ethical values, including honesty, fairness, trustworthiness, responsibility, and the avoidance of harm.
+CIVORYNTH's organisational conduct and decision-making should be guided by honesty, fairness, trustworthiness, responsibility, accountability, and the avoidance of harm.
 
-These values should inform organisational conduct and decision-making.
+These principles should inform how authority is exercised, how decisions are made, and how people are treated.
 
-CIVORYNTH does not claim religious authority. Questions requiring Islamic legal judgement should be approached carefully and referred to qualified scholars.
+> [!IMPORTANT]
+> People entrusted with organisational responsibilities should act transparently, respect others, disclose relevant conflicts of interest, and remain accountable for their decisions.
 
 ## 9. Policy review and amendments
 
