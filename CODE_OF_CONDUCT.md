@@ -79,9 +79,8 @@ CIVORYNTH seeks to maintain conduct consistent with honesty, fairness, trustwort
 
 Participants should respect intellectual property, privacy, confidentiality, and applicable project licences.
 
-CIVORYNTH seeks to operate consistently with Islamic ethical values but does not claim religious authority or scholarly endorsement.
-
-Questions requiring Islamic legal judgement should be referred to qualified scholars.
+> [!IMPORTANT]
+> Everyone participating in CIVORYNTH activities is expected to treat others fairly, respect their rights, protect confidential information, and avoid conduct that could cause harm.
 
 ## 6. Reporting Concerns
 
