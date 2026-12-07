@@ -101,7 +101,10 @@ CIVORYNTH seeks to approach security with honesty, responsibility, trustworthine
 
 Security research should be conducted respectfully and responsibly.
 
-These principles reflect CIVORYNTH's commitment to Islamic ethical values. This policy does not claim religious authority or scholarly endorsement.
+> [!WARNING]
+> Security testing must be authorised and conducted within appropriate boundaries. Do not access, alter, expose, or disrupt systems or information without permission.
+
+Security findings should be reported through the responsible disclosure process described in this policy.
 
 ## 10. Review and Amendments
 
