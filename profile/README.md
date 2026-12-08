@@ -42,11 +42,11 @@ CIVORYNTH is guided by the following principles:
 
 ## Ethical commitments
 
-CIVORYNTH seeks to operate in a manner consistent with Islamic ethical values, including honesty, fairness, trustworthiness, responsibility, and the avoidance of harm.
+CIVORYNTH seeks to operate according to principles of honesty, fairness, trustworthiness, responsibility, accountability, and the avoidance of harm.
 
-These commitments are intended to guide our conduct, project choices, partnerships, and future operating practices.
+These principles guide our organisational conduct, project choices, partnerships, and collaboration.
 
-We do not claim religious authority or scholarly endorsement. Questions requiring Islamic legal or scholarly judgement should be approached carefully and referred to qualified scholars.
+We aim to respect individual rights, protect privacy, act transparently, and consider the potential consequences of our work.
 
 ## Governance
 
