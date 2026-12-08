@@ -25,6 +25,9 @@ Each criterion receives a score from 1 to 5.
 
 Reviewers should explain scores rather than assigning numbers without justification.
 
+> [!NOTE]
+> Reviewers should provide a brief explanation for every score. Scores should reflect the evidence available, not personal preference or assumptions.
+
 ## 3. Project Information
 
 - **Project name:**
@@ -152,6 +155,9 @@ Consider:
 
 A high total score does not override serious unresolved safety, privacy, legal, security, or ethical concerns.
 
+> [!WARNING]
+> A high total score does not automatically justify accepting a proposal. Serious unresolved safety, privacy, legal, security, or ethical concerns must be addressed before a positive recommendation is made.
+
 ## 7. Additional Considerations
 
 Reviewers may also consider:
@@ -193,14 +199,12 @@ Select one recommendation:
 
 The scorecard does not independently approve projects, allocate resources, or guarantee development.
 
-## 10. Relationship to Other Documents
+## 10. Related Documents
 
-This scorecard should be used alongside:
-
-- `PROJECT_SELECTION_CRITERIA.md`
-- `PROJECT_PROPOSAL_TEMPLATE.md`
-- `GOVERNANCE.md`
-- `CONTRIBUTING.md`
+- [Project Selection Criteria](PROJECT_SELECTION_CRITERIA.md)
+- [Project Proposal Template](PROJECT_PROPOSAL_TEMPLATE.md)
+- [Governance Policy](GOVERNANCE.md)
+- [Contributing Guidelines](CONTRIBUTING.md)
 
 ## 11. Review and Updates
 
