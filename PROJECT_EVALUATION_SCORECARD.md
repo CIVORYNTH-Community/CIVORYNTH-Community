@@ -23,8 +23,6 @@ Each criterion receives a score from 1 to 5.
 | 4 | Strong | The criterion is addressed clearly and convincingly. |
 | 5 | Excellent | The proposal addresses the criterion exceptionally well. |
 
-Reviewers should explain scores rather than assigning numbers without justification.
-
 > [!NOTE]
 > Reviewers should provide a brief explanation for every score. Scores should reflect the evidence available, not personal preference or assumptions.
 
@@ -152,8 +150,6 @@ Consider:
 **Unresolved concerns:**
 
 [List concerns that require further investigation]
-
-A high total score does not override serious unresolved safety, privacy, legal, security, or ethical concerns.
 
 > [!WARNING]
 > A high total score does not automatically justify accepting a proposal. Serious unresolved safety, privacy, legal, security, or ethical concerns must be addressed before a positive recommendation is made.
