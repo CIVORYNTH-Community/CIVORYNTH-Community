@@ -9,6 +9,9 @@ This document establishes the criteria CIVORYNTH uses to assess proposed project
 
 The criteria aim to encourage projects that provide meaningful value, address genuine needs, and can be developed responsibly.
 
+> [!IMPORTANT]
+> Meeting the selection criteria does not guarantee that a project will be approved or developed. Each proposal must be evaluated according to its merits, available resources, and potential risks.
+
 ## 2. Core Selection Principles
 
 Projects should be considered according to their:
@@ -91,14 +94,12 @@ Evaluators should:
 - Consider feedback and additional evidence.
 - Avoid making promises about resources or development before approval.
 
-## 7. Relationship to Other Documents
+## 7. Related Documents
 
-This document should be read alongside:
-
-- `PROJECT_PROPOSAL_TEMPLATE.md`
-- `PROJECT_EVALUATION_SCORECARD.md`
-- `GOVERNANCE.md`
-- `CONTRIBUTING.md`
+- [Project Proposal Template](PROJECT_PROPOSAL_TEMPLATE.md)
+- [Project Evaluation Scorecard](PROJECT_EVALUATION_SCORECARD.md)
+- [Governance Policy](GOVERNANCE.md)
+- [Contributing Guidelines](CONTRIBUTING.md)
 
 ## 8. Review and Updates
 
