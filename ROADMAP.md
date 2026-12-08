@@ -72,7 +72,8 @@ Establish a structured process for proposing, evaluating, and preparing projects
 Planned activities:
 
 - Identify genuine problems that CIVORYNTH projects could address.
-- Collect and evaluate project proposals in accordance with the [Contributing Guidelines](CONTRIBUTING.md).
+- Collect project proposals in accordance with the [Contributing Guidelines](CONTRIBUTING.md).
+- Evaluate proposals using the [Project Selection Criteria](PROJECT_SELECTION_CRITERIA.md) and [Project Evaluation Scorecard](PROJECT_EVALUATION_SCORECARD.md).
 - Define project objectives and intended audiences.
 - Assess technical feasibility and available resources.
 - Establish project documentation standards.
