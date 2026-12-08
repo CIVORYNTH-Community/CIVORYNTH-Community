@@ -133,6 +133,11 @@ A project proposal is a request for consideration. It is not an approved project
 
 Only an actual documented decision should be represented as approval.
 
+For information about how project proposals are assessed, see:
+
+- [Project Selection Criteria](PROJECT_SELECTION_CRITERIA.md)
+- [Project Evaluation Scorecard](PROJECT_EVALUATION_SCORECARD.md)
+
 ## 5. Submitting Contributions
 
 Contributors should:
