@@ -86,7 +86,7 @@ Project repositories will be published here as they become ready for public deve
 
 We believe meaningful progress comes from collaboration, mutual respect, and shared responsibility.
 
-Community guidelines, contribution procedures, and governance documentation will be published as they are established.
+Our community guidelines, contribution procedures, and governance policies are documented in our public organisational files.
 
 ## A long-term commitment
 
