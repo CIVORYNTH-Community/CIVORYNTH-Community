@@ -2,7 +2,7 @@
 
 **Organisation:** CIVORYNTH  
 **Document:** Project Proposal Template  
-**Version:** 1.2  
+**Version:** 1.3  
 **Status:** Updated template  
 **Last updated:** December 2026
 
@@ -39,6 +39,13 @@ A proposal may request **research or discovery only**. Such a proposal does not 
 ## Main Sections
 
 1. [Proposal Information](#1-proposal-information)
+   - [1.1 Project Name](#11-project-name)
+   - [1.2 Short Description](#12-short-description)
+   - [1.3 Proposal Identification](#13-proposal-identification)
+   - [1.4 Proposer Information](#14-proposer-information)
+   - [1.5 Proposal Classification](#15-proposal-classification)
+   - [1.6 Proposal Status](#16-proposal-status)
+   - [1.7 Project Leadership Preference](#17-project-leadership-preference)
 2. [Executive Summary](#2-executive-summary)
 3. [Problem and Opportunity](#3-problem-and-opportunity)
 4. [Intended Users and Beneficiaries](#4-intended-users-and-beneficiaries)
@@ -117,7 +124,7 @@ Choose the most appropriate category:
 
 Initial status: **Proposed**
 
-Possible statuses during evaluation:
+Possible statuses during evaluation and the project lifecycle:
 
 - Proposed
 - Under review
@@ -133,6 +140,26 @@ Possible statuses during evaluation:
 A status must reflect an actual decision. Submission alone does not constitute approval.
 
 Acceptance for further planning is not the same as approval to begin development.
+
+The status **Approved for development** may only be assigned after the separate development-readiness assessment and documented approval described in Section 19.5.
+
+## 1.7 Project Leadership Preference
+
+**Required**
+
+Indicate whether you are interested in taking responsibility for leading the proposed project. This records a preference only; it does not automatically assign a leadership role.
+
+- [ ] I would like to lead the project.
+- [ ] I would like to co-lead the project.
+- [ ] I would like to suggest another leadership arrangement.
+- [ ] I am not seeking a leadership role.
+- [ ] I am unsure at this stage.
+
+**Suggested leadership arrangement:**
+
+[Describe any proposed roles or responsibilities, if known.]
+
+Project leadership must be discussed, agreed upon by the relevant people, and documented as part of the appropriate project decision and establishment process. No person should be assigned responsibilities without their agreement.
 
 [↑ Back to Table of Contents](#table-of-contents)
 
@@ -755,6 +782,8 @@ Disclose any relevant personal, organisational, or financial interests that coul
 
 **Required**
 
+All projects established or hosted under CIVORYNTH must be open source and use an appropriate, recognised, clearly documented licence.
+
 ## 10.1 Proposed Project Licence
 
 Identify the intended licence, if known.
@@ -762,12 +791,18 @@ Identify the intended licence, if known.
 - [ ] Apache License 2.0
 - [ ] GNU General Public License version 3.0
 - [ ] Creative Commons Attribution 4.0 International
-- [ ] Another recognised licence: [Specify]
+- [ ] Another recognised open-source licence: [Specify]
 - [ ] Not yet determined
 
-The appropriate licence depends on the type of project and its distribution model. CIVORYNTH's Licensing Policy provides the organisation's initial guidance.
+**CIVORYNTH hosting requirement:**
 
-Do not select a licence without considering the project's content, dependencies, and intended use.
+All projects established or hosted under CIVORYNTH must be open source and use an appropriate, recognised, clearly documented licence.
+
+A licence may remain undetermined during the initial research and planning stages while its suitability is investigated. However, an appropriate licence must be selected and documented before a project is formally established or hosted under CIVORYNTH and before development contributions are accepted under the organisation.
+
+The appropriate licence depends on the type of project, its content, dependencies, and intended use. Consult the CIVORYNTH Licensing Policy when considering the options.
+
+Do not assume that a licence can be selected without checking third-party materials and their licence conditions.
 
 ## 10.2 Third-Party Materials
 
@@ -992,10 +1027,13 @@ Consider:
 Identify who is proposed to coordinate development and maintenance.
 
 - Proposed project lead: [Name or role]
+- Proposed co-lead: [Name or role, if applicable]
 - Proposed maintainer: [Name or role, if known]
 - Additional responsibilities: [Details]
 
 Do not assign responsibilities to people without their agreement.
+
+Any proposed leadership arrangement must be agreed upon and documented through the appropriate CIVORYNTH decision and establishment process.
 
 ## 13.3 Long-Term Viability
 
@@ -1227,9 +1265,12 @@ Before submitting, review the following.
 - [ ] Security risks have been considered.
 - [ ] Safety and potential misuse have been considered.
 - [ ] Licensing and third-party materials have been considered.
+- [ ] The open-source licensing requirement for CIVORYNTH-hosted projects is understood.
 - [ ] Maintenance responsibilities have been considered.
 - [ ] Significant risks have been documented.
 - [ ] Conflicts of interest have been disclosed where relevant.
+- [ ] Project leadership preferences have been recorded.
+- [ ] Proposed responsibilities have not been assigned without agreement.
 
 ### Documentation
 
@@ -1289,19 +1330,18 @@ Beneficiary understanding, quality of evidence, measurable outcomes, and opportu
 
 [Identify unanswered questions.]
 
-## 19.4 Decision
+## 19.4 Evaluation Outcome
 
-Select the outcome that reflects the actual decision.
+Select the outcome that reflects the evaluation decision.
 
 - [ ] Accepted for further planning
-- [ ] Approved for development
 - [ ] Revision requested
 - [ ] Deferred
 - [ ] Declined
 - [ ] Withdrawn
 - [ ] Other: [Specify]
 
-**Decision explanation:**
+**Reason for outcome:**
 
 [Explain the reasoning.]
 
@@ -1311,11 +1351,48 @@ Select the outcome that reflects the actual decision.
 
 **Relevant discussion or decision record:** [Link]
 
-Acceptance for further planning permits additional investigation and preparation. It does not authorise development unless a separate development decision is recorded.
+Acceptance for further planning permits additional investigation and preparation. It does not authorise project development.
 
-## 19.5 Approval Conditions
+A scorecard recommendation or evaluation outcome must not be treated as development approval.
 
-If the proposal is approved, document any conditions.
+## 19.5 Separate Development Approval
+
+Complete this subsection only after further planning and the development-readiness assessment have been completed.
+
+Before development is approved, confirm that:
+
+- [ ] The project scope and initial deliverables are documented.
+- [ ] Required resources and development capacity have been assessed.
+- [ ] Project leadership and responsibilities have been agreed and documented.
+- [ ] Significant risks and necessary safeguards have been reviewed.
+- [ ] An appropriate recognised open-source licence has been selected and documented.
+- [ ] Third-party materials and licence compatibility have been considered.
+- [ ] A realistic development and maintenance plan exists.
+- [ ] Any required additional research or conditions have been addressed.
+
+**Development decision:**
+
+- [ ] Approved for development
+- [ ] Returned for further planning or revisions
+- [ ] Deferred
+- [ ] Declined
+- [ ] Not yet considered
+
+**Decision explanation:**
+
+[Explain the reasoning and any conditions.]
+
+**Decision date:** [YYYY-MM-DD]
+
+**Authorised decision-maker:** [Name or role]
+
+**Relevant decision record:** [Link]
+
+Approval must follow CIVORYNTH's governance arrangements. It should not be inferred from a scorecard recommendation or acceptance for further planning.
+
+## 19.6 Approval Conditions
+
+If development is approved, document any conditions.
 
 Examples:
 
@@ -1332,7 +1409,7 @@ Examples:
 
 [List conditions or write "None".]
 
-## 19.6 Next Steps
+## 19.7 Next Steps
 
 | Action | Responsible person | Target date or condition | Status |
 |---|---|---|---|
@@ -1353,6 +1430,7 @@ Record significant changes and decisions.
 | 1.0 | [YYYY-MM-DD] | [Name or role] | Initial proposal template |
 | 1.1 | December 2026 | CIVORYNTH | Added research evidence, alternatives, opportunity cost, and clearer proposal review guidance. |
 | 1.2 | December 2026 | CIVORYNTH | Clarified research-only proposals, proportionate requirements, evaluation alignment, and approval boundaries. |
+| 1.3 | December 2026 | CIVORYNTH | Added project leadership preference, clarified open-source licensing requirements, updated the table of contents, and separated evaluation outcomes from development approval. |
 
 [↑ Back to Table of Contents](#table-of-contents)
 
@@ -1364,7 +1442,11 @@ Submitting a project proposal does not guarantee acceptance, funding, developmen
 
 CIVORYNTH evaluates proposals according to their usefulness, feasibility, expected impact, resource requirements, risks, ethical alignment, supporting evidence, and consistency with organisational principles.
 
-Acceptance for further planning does not constitute approval to begin development. Development should only proceed after the appropriate decision and planning steps have been completed.
+Acceptance for further planning does not constitute approval to begin development. Development should only proceed after the appropriate planning, readiness assessment, and documented approval have been completed.
+
+All projects established or hosted under CIVORYNTH must be open source and use an appropriate, recognised, clearly documented licence. Independent projects may remain outside CIVORYNTH and are not automatically subject to its project-hosting requirements.
+
+Project leadership is not automatically assigned to the proposer. Leadership arrangements must be agreed upon and documented through the appropriate process.
 
 During its initial stage, the founder coordinates organisational and project decisions in accordance with the CIVORYNTH Governance Policy. As the organisation develops, community participation may increase through documented governance arrangements.
 
@@ -1378,6 +1460,7 @@ For additional guidance, consult:
 - [CIVORYNTH Licensing Policy](LICENSING.md)
 - [CIVORYNTH Security Policy](SECURITY.md)
 - [CIVORYNTH Development Roadmap](ROADMAP.md)
+- [CIVORYNTH Project Model](PROJECT_MODEL.md)
 - [CIVORYNTH Project Selection Criteria](PROJECT_SELECTION_CRITERIA.md)
 - [CIVORYNTH Project Evaluation Scorecard](PROJECT_EVALUATION_SCORECARD.md)
 
