@@ -2,17 +2,17 @@
 
 **Organisation:** CIVORYNTH  
 **Document:** Project Model  
-**Version:** 1.0  
-**Status:** Initial project model  
+**Version:** 1.1  
+**Status:** Updated project model  
 **Governance model:** Open project community
 
 ---
 
 ## 1. Purpose
 
-This document explains how projects are proposed, reviewed, approved, established, led, maintained, and governed within CIVORYNTH.
+This document explains how projects are proposed, reviewed, evaluated, planned, approved, established, led, maintained, and governed within CIVORYNTH.
 
-CIVORYNTH follows an open project community model. People may propose ideas, establish project teams, lead approved projects, and contribute to initiatives that align with the organisation's mission and principles.
+CIVORYNTH follows an open project community model. People may propose ideas, participate in project teams, lead approved projects, and contribute to initiatives that align with the organisation's mission and principles.
 
 The purpose of this model is to encourage initiative and collaboration while maintaining transparency, accountability, responsible development, and long-term project quality.
 
@@ -38,7 +38,7 @@ CIVORYNTH allows participation in several ways.
 
 Anyone may submit a proposal for a project or initiative that aligns with CIVORYNTH's mission and requirements.
 
-Proposers should explain the problem or opportunity, intended beneficiaries, supporting evidence, proposed approach, risks, licensing, required resources, and maintenance considerations.
+Proposers should explain the problem or opportunity, intended beneficiaries, supporting evidence, proposed approach, risks, licensing considerations, required resources, and maintenance considerations.
 
 The [Project Proposal Template](PROJECT_PROPOSAL_TEMPLATE.md) should be used for substantial proposals.
 
@@ -46,7 +46,7 @@ The [Project Proposal Template](PROJECT_PROPOSAL_TEMPLATE.md) should be used for
 
 A proposer may be considered to lead the project they proposed.
 
-Project leadership is not automatic upon submitting a proposal. It should be agreed as part of the documented project approval and establishment process.
+Project leadership is not automatic upon submitting a proposal. It should be agreed and documented as part of the project approval and establishment process.
 
 A project leader may coordinate:
 
@@ -95,21 +95,31 @@ Each project must:
 - Respect the licences of third-party software and materials.
 - Provide required attribution and notices.
 - Avoid including materials without appropriate permission.
-- Explain any relevant licensing restrictions or compatibility considerations.
+- Explain relevant licensing restrictions or compatibility considerations.
 
 CIVORYNTH's preferred default software licence is Apache License 2.0. GPL-3.0 may be appropriate when preserving the openness of redistributed derivative works is an important objective.
 
-Educational materials and documentation may use Creative Commons Attribution 4.0 International (CC BY 4.0) where appropriate.
+Educational materials and documentation may use Creative Commons Attribution 4.0 International (CC BY 4.0) where appropriate. This licence is intended for suitable creative content and documentation, not as a substitute for a software licence.
 
-The applicable project licence must be decided and documented before contributions are accepted.
+The appropriate licence may remain undecided during the research and planning stages while its suitability is investigated.
 
-Contributors retain the rights they hold in their original work, subject to the licence and any applicable agreements. CIVORYNTH does not automatically acquire ownership of contributions.
+However, the applicable licence must be selected and documented before:
+
+- A project is formally established under CIVORYNTH.
+- Contributions are accepted under the CIVORYNTH project.
+- Development begins as an established CIVORYNTH project.
+
+Licensing decisions should consider the project's content, intended use, dependencies, third-party materials, and compatibility requirements.
+
+Contributors retain the rights they hold in their original work, subject to the applicable licence and any relevant agreements. CIVORYNTH does not automatically acquire ownership of contributions.
 
 For further details, see the [Licensing Policy](LICENSING.md).
 
-## 5. Project Proposal and Approval Process
+## 5. Project Proposal, Evaluation, and Approval Process
 
 Projects should follow a documented process before being established under CIVORYNTH.
+
+The process distinguishes between an evaluation recommendation, further planning, development-readiness assessment, and final approval for development.
 
 ### Stage 1: Proposal Submission
 
@@ -122,6 +132,8 @@ The proposal should identify its initial purpose and explain whether it requests
 The proposal is checked for clarity and completeness.
 
 The proposer may be asked to provide additional information or revise the proposal.
+
+An initial review does not constitute approval for development.
 
 ### Stage 3: Research and Evaluation
 
@@ -138,31 +150,95 @@ The review should consider:
 
 Relevant evidence, alternatives, uncertainties, and resource requirements should also be considered.
 
-### Stage 4: Decision
+The evaluation should distinguish between established evidence, reasonable assumptions, and unresolved questions.
 
-A proposal may receive one of these outcomes:
+### Stage 4: Evaluation Recommendation
 
-- **Accepted for further planning:** The proposal may proceed to more detailed planning. This is not approval to begin development.
-- **Revision requested:** The proposer should address identified questions or concerns.
-- **Deferred:** The proposal may be reconsidered later.
-- **Declined:** The proposal is not accepted under the current requirements.
-- **Approved for development:** The proposal has completed the necessary planning and may proceed within its documented scope and available capacity.
+Following evaluation, the proposal may receive one of these recommendations:
 
-The decision and its reasoning should be recorded appropriately.
+- **Accept for further planning:** The proposal has sufficient potential to proceed to more detailed planning. This is not approval to begin development.
+- **Request revisions:** The proposer should address identified questions, weaknesses, or concerns before further consideration.
+- **Defer:** The proposal may be reconsidered later, for example when additional evidence, resources, or suitable conditions become available.
+- **Reject:** The proposal is not accepted under the current requirements or is not considered suitable for CIVORYNTH.
 
-### Stage 5: Project Establishment
+The evaluation recommendation and its reasoning should be recorded appropriately.
 
-Before a project is established, its initial arrangements should identify:
+An acceptance for further planning does not guarantee that the project will receive final development approval.
 
-- Project purpose and scope.
+### Stage 5: Further Planning
+
+Proposals accepted for further planning should be developed into more detailed project plans.
+
+Planning should clarify, as appropriate:
+
+- Project purpose, objectives, and scope.
+- Intended beneficiaries and expected outcomes.
+- Proposed features, activities, or research work.
+- Evidence supporting the proposed approach.
+- Available alternatives and relevant limitations.
+- Technical or operational requirements.
+- Expected resources and available capacity.
+- Potential risks and appropriate safeguards.
+- Accessibility considerations.
+- Proposed leadership and responsibilities.
+- Licensing requirements and suitable options.
+- Maintenance, continuity, and handover arrangements.
+- Initial milestones and measures of progress.
+
+The level of planning should be proportionate to the project's complexity, potential impact, and risks.
+
+### Stage 6: Development-Readiness Assessment
+
+Before a project receives final approval for development, its readiness should be assessed.
+
+The assessment should determine whether:
+
+- The project purpose and scope are sufficiently clear.
+- The proposed approach is reasonably feasible.
+- Significant risks and limitations have been considered.
+- Appropriate safeguards have been identified.
+- Suitable leadership and responsibilities have been agreed.
+- Required resources and capacity are reasonably available.
+- A suitable open-source licence has been selected and documented.
+- Maintenance and continuity arrangements are sufficiently clear.
+- The project can comply with CIVORYNTH's applicable policies.
+
+Outstanding issues should be documented.
+
+A project that is not yet ready may be returned for further planning or revisions rather than approved prematurely.
+
+### Stage 7: Final Development Decision
+
+Following the readiness assessment, a separate final decision should be recorded.
+
+Possible outcomes include:
+
+- **Approved for development:** The project has satisfied the applicable requirements and may begin development within its documented scope and available capacity.
+- **Returned for further planning or revisions:** Additional work is required before development approval can be considered.
+- **Deferred:** The project may be reconsidered when suitable conditions or resources become available.
+- **Declined:** The project will not proceed under CIVORYNTH.
+- **Withdrawn:** The proposer has withdrawn the proposal.
+
+The final decision should identify its reasoning, approved scope, relevant responsibilities, and any conditions attached to approval.
+
+Approval applies only to the documented project scope. Significant changes may require additional review or approval.
+
+### Stage 8: Project Establishment
+
+After final development approval, the project may be formally established under CIVORYNTH.
+
+Its initial arrangements should identify:
+
+- Project purpose and approved scope.
 - Project leader or responsible maintainer.
 - Initial contributors, if any.
 - Repository and documentation arrangements.
 - Applicable open-source licence.
 - Contribution instructions.
 - Relevant risks and safeguards.
-- Initial development or research plan.
+- Initial development plan.
 - Maintenance expectations.
+- Reporting and communication arrangements.
 
 Not every project requires the same level of documentation. Requirements should be proportionate to its complexity and potential impact.
 
@@ -184,6 +260,8 @@ Responsibilities may include:
 - Communicating important decisions.
 - Monitoring project risks and limitations.
 - Raising issues that require organisational attention.
+
+Leadership arrangements should be agreed and documented before development approval. A proposer's preference to lead a project does not automatically establish their appointment or authority.
 
 ### 6.2 Maintainers
 
@@ -244,6 +322,8 @@ Examples include:
 
 Where appropriate, contributors and affected community members should have an opportunity to provide feedback.
 
+Decisions that materially change the approved project scope may require additional organisational review.
+
 ### 7.3 Organisational Oversight
 
 CIVORYNTH retains responsibility for ensuring that projects hosted under its organisation comply with applicable organisational policies and requirements.
@@ -297,7 +377,8 @@ Project documentation should identify project leaders and maintainers where appr
 Important project records should include, where relevant:
 
 - Project proposals and decisions.
-- Project objectives and scope.
+- Evaluation findings and recommendations.
+- Project objectives and approved scope.
 - Leadership and maintenance responsibilities.
 - Significant direction changes.
 - Important releases and milestones.
@@ -323,7 +404,7 @@ Where project-specific instructions are necessary, they should remain consistent
 
 ## 11. Current Status and Future Development
 
-This is CIVORYNTH's initial project model.
+This is CIVORYNTH's updated project model.
 
 The organisation is still establishing its operational procedures. Some processes described here are intended arrangements and may require further implementation as projects and community participation develop.
 
