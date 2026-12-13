@@ -41,11 +41,17 @@ Security research must respect applicable laws, permissions, and the rights of o
 
 Security vulnerabilities should not be reported through public GitHub issues or discussions when doing so could expose sensitive information or enable exploitation.
 
-Where GitHub private vulnerability reporting is enabled for a repository, use that facility.
+Where GitHub private vulnerability reporting is enabled for a repository, reporters are encouraged to use that facility.
 
-If private vulnerability reporting is unavailable, contact the responsible maintainers through an established private communication channel.
+Alternatively, potential security vulnerabilities affecting CIVORYNTH projects may be reported privately by emailing:
 
-CIVORYNTH does not currently claim to operate a dedicated security response team or guarantee a particular response time.
+**civorynth.contact@gmail.com**
+
+When submitting a report, please include a clear description of the concern and any relevant information that can help maintainers assess it.
+
+Do not include passwords, access tokens, private keys, or unrelated personal information.
+
+CIVORYNTH does not currently operate a dedicated security response team or guarantee a particular response time.
 
 ## 5. Information in a Report
 
@@ -59,18 +65,6 @@ Where possible, a report should include:
 - Any suggested mitigation, if known.
 
 Do not include passwords, access tokens, private keys, or unrelated personal information.
-
-## 5. Reporting a Vulnerability
-
-If you discover a potential security vulnerability affecting a CIVORYNTH project, please report it privately by emailing:
-
-**[civorynth.contact@gmail.com]**
-
-Please do not disclose sensitive vulnerability details through public GitHub issues or discussions.
-
-When submitting a report, include a clear description of the concern and any relevant information that can help us assess it.
-
-CIVORYNTH will handle reports responsibly and make reasonable efforts to protect the reporter's privacy.
 
 ## 6. Review and Response
 
@@ -122,13 +116,15 @@ Security findings should be reported through the responsible disclosure process 
 
 This policy may be reviewed as CIVORYNTH's projects and infrastructure develop.
 
-Reporting arrangements, response procedures, and security practices may be expanded as organisational capacity grows.
+Reporting procedures, response practices, and security arrangements may be expanded as organisational capacity grows.
 
 ## 11. Current Status
 
 This is the initial Security Policy of CIVORYNTH.
 
-Dedicated security reporting arrangements and more detailed response procedures may be introduced in the future.
+CIVORYNTH currently provides private security reporting through its designated contact email and GitHub's private vulnerability reporting feature where enabled.
+
+A dedicated security response team and more detailed response procedures may be introduced as the organisation develops.
 
 ---
 
