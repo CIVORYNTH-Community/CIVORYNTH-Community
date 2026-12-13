@@ -54,6 +54,18 @@ Our governance approach is documented and may evolve as the organisation matures
 
 Read our [Governance Policy](GOVERNANCE.md).
 
+## Our project model
+
+CIVORYNTH follows an **open project community model**.
+
+People may propose projects, help shape new initiatives, lead approved projects, or contribute to existing work. Project leaders and maintainers coordinate their projects within CIVORYNTH's shared policies and responsibilities.
+
+All projects hosted under CIVORYNTH must be open source and use clearly documented licences.
+
+People may also continue to develop independent projects outside the organisation.
+
+Read our [Project Model](PROJECT_MODEL.md) to understand how projects are proposed, approved, led, maintained, and governed.
+
 ## Current status
 
 CIVORYNTH is in its initial establishment and research phase.
@@ -94,6 +106,7 @@ The following documents establish CIVORYNTH's initial organisational guidelines 
 | Document | Purpose |
 |---|---|
 | [Governance Policy](GOVERNANCE.md) | Governance structure and decision-making. |
+| [Project Model](PROJECT_MODEL.md) | How projects are proposed, approved, led, maintained, and governed. |
 | [Contributing Guidelines](CONTRIBUTING.md) | Guidelines for contributors. |
 | [Code of Conduct](CODE_OF_CONDUCT.md) | Community behaviour and accountability. |
 | [Licensing Policy](LICENSING.md) | Licensing principles and responsibilities. |
