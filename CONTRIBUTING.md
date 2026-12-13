@@ -2,7 +2,7 @@
 
 **Organisation:** CIVORYNTH  
 **Document:** Contribution Guidelines  
-**Version:** 1.0  
+**Version:** 1.1  
 **Status:** Initial guidelines
 
 ## 1. Welcome
@@ -82,7 +82,7 @@ Beginners are welcome. Contributors should choose tasks that match their current
 
 Community members may suggest new projects, features, improvements, and other initiatives that align with CIVORYNTH's mission.
 
-### 4.1 Suggesting improvements
+### 4.1 Suggesting Improvements
 
 Small suggestions and improvements may be raised through the appropriate project discussion or contribution channel.
 
@@ -93,7 +93,7 @@ Please explain:
 - Who may benefit.
 - Any relevant limitations or concerns.
 
-### 4.2 Proposing new projects
+### 4.2 Proposing New Projects
 
 Substantial proposals for new projects or initiatives should use the [CIVORYNTH Project Proposal Template](PROJECT_PROPOSAL_TEMPLATE.md).
 
@@ -109,7 +109,7 @@ The template helps proposers document:
 
 Proposals should provide accurate information. Unknown details should be identified rather than guessed.
 
-### 4.3 Review and consideration
+### 4.3 Review and Consideration
 
 Proposals may be reviewed according to CIVORYNTH's Governance Policy and relevant organisational principles.
 
@@ -127,7 +127,7 @@ Submitting a proposal does not guarantee acceptance, funding, development, publi
 
 Proposal outcomes and significant decisions should be documented and communicated appropriately.
 
-### 4.4 Important distinction
+### 4.4 Project Assessment
 
 A project proposal is a request for consideration. It is not an approved project, a development commitment, or confirmation that resources are available.
 
@@ -137,8 +137,55 @@ For information about how project proposals are assessed, see:
 
 - [Project Selection Criteria](PROJECT_SELECTION_CRITERIA.md)
 - [Project Evaluation Scorecard](PROJECT_EVALUATION_SCORECARD.md)
+- [CIVORYNTH Project Model](PROJECT_MODEL.md)
 
-## 5. Submitting Contributions
+### 4.5 Project Leadership
+
+CIVORYNTH supports an open project community in which people may propose projects and, where approved, take responsibility for leading them.
+
+A proposer may be considered for project leadership. However, submitting a proposal does not automatically grant leadership or ownership of a CIVORYNTH-hosted project.
+
+Project leadership arrangements should be discussed and documented as part of the project's establishment.
+
+Project leaders and maintainers are expected to:
+
+- Coordinate development and collaboration.
+- Communicate project progress and important decisions.
+- Maintain appropriate documentation.
+- Encourage responsible and constructive participation.
+- Follow CIVORYNTH policies and the project's licence.
+- Communicate significant risks, limitations, and maintenance needs.
+
+Leadership responsibilities may be adjusted as projects and their communities develop.
+
+### 4.6 Joining Existing Projects
+
+Community members may express interest in joining existing CIVORYNTH projects.
+
+Participation depends on the project's needs, available responsibilities, and any project-specific requirements.
+
+Contributors may help through development, research, documentation, testing, translation, accessibility, design, feedback, or other relevant activities.
+
+Project maintainers should communicate suitable tasks and expectations where practical.
+
+## 5. CIVORYNTH Projects and Independent Projects
+
+CIVORYNTH is an open project community.
+
+People may:
+
+- Propose projects for consideration by CIVORYNTH.
+- Participate in approved CIVORYNTH projects.
+- Lead projects when leadership arrangements have been agreed.
+- Independently develop projects outside CIVORYNTH.
+
+Projects officially hosted under CIVORYNTH must be open-source and use a recognised, clearly documented licence appropriate to their purpose.
+
+Independent projects developed outside CIVORYNTH remain separate from the organisation unless a documented agreement establishes otherwise.
+
+For further information, see the [CIVORYNTH Project Model](PROJECT_MODEL.md) and [Licensing Policy](LICENSING.md).
+
+## 6. Submitting Contributions
 
 Contributors should:
 
@@ -152,7 +199,7 @@ Contributors should:
 
 For software contributions, pull requests should include a clear description of the changes and relevant testing information.
 
-## 6. Code of Conduct
+## 7. Code of Conduct
 
 Everyone participating in CIVORYNTH activities is expected to:
 
@@ -167,7 +214,9 @@ Everyone participating in CIVORYNTH activities is expected to:
 
 Serious or repeated violations may result in moderation or restrictions on participation.
 
-## 7. Ethical and Responsible Contributions
+Please also read the [CIVORYNTH Code of Conduct](CODE_OF_CONDUCT.md).
+
+## 8. Ethical and Responsible Contributions
 
 CIVORYNTH promotes contributions based on honesty, fairness, trustworthiness, responsibility, and the avoidance of harm.
 
@@ -184,7 +233,7 @@ Contributors should:
 > [!IMPORTANT]
 > All contributions should respect the rights, privacy, safety, and legitimate interests of others. Contributors are expected to act honestly and responsibly.
 
-## 8. Security and Responsible Disclosure
+## 9. Security and Responsible Disclosure
 
 Security vulnerabilities should not be publicly exposed before they can be responsibly addressed.
 
@@ -197,7 +246,7 @@ Potential security vulnerabilities affecting CIVORYNTH projects should be report
 
 For further information, please read the [CIVORYNTH Security Policy](SECURITY.md).
 
-## 9. Reviews and Acceptance
+## 10. Reviews and Acceptance
 
 Contributions may be reviewed before acceptance.
 
@@ -215,7 +264,7 @@ A contribution may be accepted, declined, or returned for revision.
 
 Review decisions should be communicated respectfully and with appropriate explanations.
 
-## 10. Recognition and Attribution
+## 11. Recognition and Attribution
 
 CIVORYNTH values the efforts of its contributors.
 
@@ -223,15 +272,15 @@ Where appropriate, contributors should receive recognition for meaningful work.
 
 Contributors should retain the rights they hold under applicable law and the relevant project licence. Contributions must follow the licensing terms established by the individual project.
 
-## 11. Project-Specific Guidelines
+## 12. Project-Specific Guidelines
 
 Individual CIVORYNTH projects may establish additional contribution instructions.
 
 These may include development environments, coding conventions, testing procedures, documentation requirements, security practices, and review workflows.
 
-Project-specific instructions should remain consistent with CIVORYNTH's organisational principles.
+Project-specific instructions should remain consistent with CIVORYNTH's organisational principles and applicable organisation policies.
 
-## 12. Current Status and Future Development
+## 13. Current Status and Future Development
 
 These are the initial contribution guidelines for CIVORYNTH.
 
