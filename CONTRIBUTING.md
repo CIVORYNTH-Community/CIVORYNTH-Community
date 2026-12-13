@@ -190,9 +190,12 @@ Security vulnerabilities should not be publicly exposed before they can be respo
 
 Contributors should avoid publishing passwords, access tokens, private keys, personal information, or other sensitive data.
 
-Security concerns should be reported privately through an appropriate contact channel when one is established.
+Potential security vulnerabilities affecting CIVORYNTH projects should be reported privately through:
 
-Until such a channel is available, contributors should avoid placing sensitive details in public issues or discussions.
+- **Email:** civorynth.contact@gmail.com
+- **GitHub Private Vulnerability Reporting:** Where enabled for the relevant repository.
+
+For further information, please read the [CIVORYNTH Security Policy](SECURITY.md).
 
 ## 9. Reviews and Acceptance
 
