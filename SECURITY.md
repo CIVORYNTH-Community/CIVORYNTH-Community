@@ -60,6 +60,18 @@ Where possible, a report should include:
 
 Do not include passwords, access tokens, private keys, or unrelated personal information.
 
+## 5. Reporting a Vulnerability
+
+If you discover a potential security vulnerability affecting a CIVORYNTH project, please report it privately by emailing:
+
+**[civorynth.contact@gmail.com]**
+
+Please do not disclose sensitive vulnerability details through public GitHub issues or discussions.
+
+When submitting a report, include a clear description of the concern and any relevant information that can help us assess it.
+
+CIVORYNTH will handle reports responsibly and make reasonable efforts to protect the reporter's privacy.
+
 ## 6. Review and Response
 
 CIVORYNTH intends to:
