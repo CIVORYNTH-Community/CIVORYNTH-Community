@@ -2,8 +2,8 @@
 
 **Organisation:** CIVORYNTH  
 **Document:** Contribution Guidelines  
-**Version:** 1.1  
-**Status:** Initial guidelines
+**Version:** 1.2  
+**Status:** Updated contribution guidelines
 
 ## 1. Welcome
 
@@ -111,21 +111,22 @@ Proposals should provide accurate information. Unknown details should be identif
 
 ### 4.3 Review and Consideration
 
-Proposals may be reviewed according to CIVORYNTH's Governance Policy and relevant organisational principles.
+Proposals may be reviewed according to CIVORYNTH's Governance Policy, Project Model, and relevant organisational principles.
 
-A proposal may be:
+Following initial review and evaluation, a proposal may receive one of these recommendations:
 
-- Accepted for further planning.
-- Approved for development.
-- Returned for revision.
-- Deferred until circumstances or resources improve.
-- Declined.
+- **Accepted for further planning:** The proposal has sufficient potential to proceed to more detailed planning. This does not approve development.
+- **Returned for revision:** The proposer should address identified questions, weaknesses, or concerns before further consideration.
+- **Deferred:** The proposal may be reconsidered later when additional evidence, resources, or suitable conditions become available.
+- **Declined:** The proposal is not accepted under CIVORYNTH's current requirements or is not considered suitable.
+
+A proposal accepted for further planning must undergo the relevant planning and development-readiness assessment before a separate final development decision can be made.
 
 The proposer may be asked to clarify information or revise parts of the proposal.
 
-Submitting a proposal does not guarantee acceptance, funding, development, publication, or long-term maintenance.
+Submitting a proposal does not guarantee acceptance, development approval, funding, publication, or long-term maintenance.
 
-Proposal outcomes and significant decisions should be documented and communicated appropriately.
+Evaluation recommendations and significant decisions should be documented and communicated appropriately.
 
 ### 4.4 Project Assessment
 
@@ -282,7 +283,7 @@ Project-specific instructions should remain consistent with CIVORYNTH's organisa
 
 ## 13. Current Status and Future Development
 
-These are the initial contribution guidelines for CIVORYNTH.
+These are the updated contribution guidelines for CIVORYNTH.
 
 As the organisation grows, additional procedures may be introduced to support contributors, maintainers, project teams, and community participation.
 
