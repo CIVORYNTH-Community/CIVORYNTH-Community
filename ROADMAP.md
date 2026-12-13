@@ -1,8 +1,10 @@
 # CIVORYNTH Development Roadmap
 
-**Document status:** Initial roadmap  
-**Version:** 1.0  
+**Document status:** Updated roadmap  
+**Version:** 1.1  
 **Last updated:** December 2026
+
+---
 
 ## 1. Purpose
 
@@ -11,6 +13,8 @@ This roadmap describes the intended development direction of CIVORYNTH.
 It establishes broad priorities, development stages, and organisational goals to help the founder, contributors, and community understand how CIVORYNTH intends to progress.
 
 The roadmap is a planning document, not a guarantee of delivery dates or outcomes. Priorities may change as projects develop, resources become available, and community needs become clearer.
+
+It distinguishes between completed organisational work, current priorities, planned activities, and long-term objectives.
 
 ## 2. Long-term vision
 
@@ -39,53 +43,72 @@ All roadmap activities should follow these principles:
 
 ## 4. Development stages
 
+CIVORYNTH will progress through five broad development stages. These stages provide direction rather than fixed deadlines. Some activities may overlap as the organisation develops.
+
 ### Stage 1: Organisational foundation
 
-**Status: In progress**
+**Status: Substantially completed**
 
 Establish the basic identity, structure, and documentation of CIVORYNTH.
 
-Planned activities:
+Completed activities include:
 
-- Establish the public GitHub organisation and repository.
-- Publish the organisation's mission, vision, and principles.
-- Establish the initial governance framework ([GOVERNANCE.md](GOVERNANCE.md)).
-- Publish contribution guidelines ([CONTRIBUTING.md](CONTRIBUTING.md)).
-- Publish a community [Code of Conduct](CODE_OF_CONDUCT.md).
-- Establish licensing principles ([LICENSING.md](LICENSING.md)).
-- Publish security reporting guidance ([SECURITY.md](SECURITY.md)).
-- Create this development roadmap.
+- Establishing the public GitHub organisation and repository.
+- Publishing the organisation's mission, vision, and principles.
+- Establishing the initial governance framework ([GOVERNANCE.md](GOVERNANCE.md)).
+- Publishing contribution guidelines ([CONTRIBUTING.md](CONTRIBUTING.md)).
+- Publishing a community [Code of Conduct](CODE_OF_CONDUCT.md).
+- Establishing licensing principles ([LICENSING.md](LICENSING.md)).
+- Publishing security reporting guidance ([SECURITY.md](SECURITY.md)).
+- Creating the development roadmap.
+- Establishing project proposal and evaluation documentation.
+
+Ongoing maintenance:
+
 - Keep organisational information accurate and up to date.
+- Review policies when practical experience identifies a need for improvement.
+- Ensure public documentation reflects actual organisational practices.
 
 **Completion criteria:**
 
 - Core organisational documents are publicly available.
 - The organisation's purpose and governance approach are clearly explained.
 - Basic expectations for contributors and community members are documented.
+- Initial organisational settings and security measures have been reviewed.
 
-### Stage 2: Project planning and preparation
+### Stage 2: Research, discovery, and project preparation
 
-**Status: Planned**
+**Status: Current priority**
 
-Establish a structured process for proposing, evaluating, and preparing projects.
+Conduct structured research to identify meaningful opportunities for CIVORYNTH.
+
+The purpose of this stage is to understand genuine problems, investigate existing solutions, identify unmet needs, and determine where responsible open-source contributions could provide value.
 
 Planned activities:
 
-- Identify genuine problems that CIVORYNTH projects could address.
-- Collect project proposals in accordance with the [Contributing Guidelines](CONTRIBUTING.md).
+- Research real-world problems affecting individuals, communities, and organisations.
+- Explore needs across education, learning, technology, knowledge, productivity, accessibility, and other relevant areas.
+- Identify existing open-source and non-open-source solutions.
+- Examine the strengths, limitations, and gaps of existing solutions.
+- Identify potential beneficiaries and understand their needs.
+- Investigate opportunities where collaboration or new tools could provide meaningful improvements.
+- Collect and document evidence supporting potential project opportunities.
+- Develop project proposals using the [Project Proposal Template](PROJECT_PROPOSAL_TEMPLATE.md).
 - Evaluate proposals using the [Project Selection Criteria](PROJECT_SELECTION_CRITERIA.md) and [Project Evaluation Scorecard](PROJECT_EVALUATION_SCORECARD.md).
-- Define project objectives and intended audiences.
 - Assess technical feasibility and available resources.
-- Establish project documentation standards.
-- Define appropriate licences for individual projects.
-- Identify privacy, accessibility, security, and maintenance requirements.
-- Prioritise a manageable initial project portfolio.
+- Consider privacy, security, accessibility, safety, licensing, and maintenance requirements.
+- Compare opportunities and establish justified priorities.
+
+Research should remain open to unexpected discoveries. CIVORYNTH should not select a project simply because it is technically interesting or popular.
 
 **Completion criteria:**
 
-- Initial project proposals have been documented and evaluated.
-- Selected projects have clear objectives and scope.
-- Each approved project has an appropriate development plan.
+- Relevant problems and needs have been researched and documented.
+- Existing solutions and their limitations have been examined.
+- Potential opportunities are supported by sufficient evidence.
+- Project proposals have been evaluated consistently.
+- Any selected initial project has a clear purpose, intended audience, scope, and justification.
+- A realistic preparation and maintenance plan is available.
 
 ### Stage 3: Initial project development
 
@@ -96,11 +119,13 @@ Begin developing selected projects according to their approved plans.
 Planned activities:
 
 - Establish project repositories and development structures.
+- Define project requirements and objectives.
 - Develop initial working versions.
 - Write clear setup and usage documentation.
 - Conduct testing and resolve identified issues.
 - Review accessibility and usability.
 - Apply appropriate security and privacy practices.
+- Establish suitable licensing for each project.
 - Publish progress updates.
 - Gather feedback from potential users and contributors.
 
@@ -108,7 +133,7 @@ Planned activities:
 
 - Selected projects have functional, documented development versions.
 - Important issues are tracked and reviewed.
-- Project status and limitations are communicated honestly.
+- Project status, limitations, and known risks are communicated honestly.
 - Projects are ready for the next appropriate stage of testing or release.
 
 ### Stage 4: Public participation and improvement
@@ -126,6 +151,7 @@ Planned activities:
 - Support accessibility and localisation improvements.
 - Recognise contributions appropriately.
 - Review community processes and governance practices.
+- Encourage knowledge sharing and collaboration between contributors.
 
 **Completion criteria:**
 
@@ -148,8 +174,9 @@ Planned activities:
 - Encourage capable contributors to take on appropriate responsibilities.
 - Increase community participation in decision-making.
 - Review organisational policies periodically.
-- Explore sustainable, ethical ways to support long-term development.
+- Explore sustainable ways to support long-term development.
 - Evaluate the impact and usefulness of completed work.
+- Avoid expanding beyond available maintenance and organisational capacity.
 
 **Completion criteria:**
 
@@ -157,6 +184,7 @@ Planned activities:
 - Responsibilities are appropriately distributed.
 - Community participation is supported by clear processes.
 - Growth is based on capacity, usefulness, and responsible management.
+- Long-term commitments are supported by realistic resources.
 
 ## 5. Initial areas of focus
 
@@ -173,12 +201,16 @@ CIVORYNTH's broad areas of interest are:
 
 These are areas of interest, not a commitment to launch a separate project in every area immediately.
 
+Research may identify opportunities outside these initial areas. Any expansion should be considered through the same evaluation principles.
+
 ## 6. Project selection and prioritisation
 
 Proposed projects should be evaluated using the following considerations:
 
 - Does the project address a genuine problem or need?
 - Is its intended benefit clearly explained?
+- Is there evidence supporting the identified need?
+- Have existing solutions been examined?
 - Is the scope realistic for the available resources?
 - Can it be developed and maintained responsibly?
 - Are its licensing and intellectual property requirements understood?
@@ -186,7 +218,9 @@ Proposed projects should be evaluated using the following considerations:
 - Does it align with CIVORYNTH's principles?
 - Is there a clear reason to prioritise it over other proposals?
 
-Projects should be prioritised according to their usefulness, feasibility, expected impact, and maintenance requirements.
+Projects should be prioritised according to their usefulness, feasibility, evidence of need, expected impact, and maintenance requirements.
+
+A project should not be selected solely because it is popular, technically impressive, or easy to develop.
 
 ## 7. Progress tracking and transparency
 
@@ -199,9 +233,14 @@ Progress may be documented through:
 - Development milestones.
 - Release notes and announcements.
 - Community feedback and discussions.
+- Research summaries and project evaluations.
 - Periodic roadmap reviews.
 
-A planned activity must not be presented as completed work. Delayed, changed, or discontinued plans should be communicated accurately where relevant.
+A planned activity must not be presented as completed work.
+
+Delayed, changed, or discontinued plans should be communicated accurately where relevant.
+
+The organisation should distinguish between research findings, proposals, approved plans, active development, and completed outcomes.
 
 ## 8. Governance and roadmap decisions
 
@@ -211,7 +250,27 @@ The founder coordinates initial development and prioritisation. As participation
 
 Significant changes to the organisation's direction should be documented transparently.
 
-## 9. Review and revision
+Project selection and organisational decisions should consider available evidence, responsibilities, and resources.
+
+## 9. Resources and sustainability
+
+CIVORYNTH aims to develop responsibly within its available resources.
+
+Before committing to a project, consideration should be given to:
+
+- Development and maintenance capacity.
+- Technical requirements and infrastructure.
+- Documentation and contributor support.
+- Security and privacy responsibilities.
+- Long-term maintenance obligations.
+- Accessibility and usability requirements.
+- Any financial or operational commitments.
+
+CIVORYNTH should avoid making commitments that cannot realistically be maintained.
+
+The absence of funding should not automatically prevent useful work, but project scope must reflect actual capabilities and resources.
+
+## 10. Review and revision
 
 This roadmap is a living document.
 
@@ -223,16 +282,21 @@ It may be revised when:
 - Available resources change.
 - Existing goals become impractical or unnecessary.
 - Important risks or responsibilities are identified.
+- Research produces findings that justify a different direction.
 
 Updates should reflect actual decisions and progress rather than speculative promises.
 
-## 10. Current status
+## 11. Current status
 
-CIVORYNTH is currently establishing its organisational foundation.
+CIVORYNTH has established its initial organisational foundation, including its public GitHub presence, organisational documentation, governance framework, contribution guidelines, and initial project evaluation resources.
 
-The immediate priority is to complete the essential organisational documentation, establish a clear project planning process, and prepare realistic initial projects.
+The organisation is now moving into **structured research and project discovery**.
 
-Development will proceed progressively, with emphasis on usefulness, transparency, responsible practices, and sustainable maintenance.
+The immediate priority is to investigate genuine needs, examine existing solutions, identify meaningful opportunities, and evaluate potential projects before selecting an initial development initiative.
+
+No major project has been selected for development yet.
+
+Future development will proceed progressively, with emphasis on usefulness, evidence, transparency, responsible practices, and sustainable maintenance.
 
 ---
 
