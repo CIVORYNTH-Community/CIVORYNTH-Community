@@ -2,8 +2,9 @@
 
 **Organisation:** CIVORYNTH  
 **Document:** Project Proposal Template  
-**Version:** 1.0  
-**Status:** Initial template
+**Version:** 1.1  
+**Status:** Updated template  
+**Last updated:** December 2026
 
 ---
 
@@ -21,15 +22,19 @@ It may be used for software applications, improvements to existing projects, edu
 - Complete all sections marked **Required**.
 - Complete optional sections when relevant.
 - If information is unknown, state that it is unknown rather than inventing an answer.
-- Provide evidence and references where useful.
+- Provide credible evidence and references where useful.
+- Distinguish verified findings from assumptions.
 - Do not include passwords, access tokens, private information, or confidential security details.
+- Do not present proposed work as approved or completed work.
 - A proposal is a request for consideration, not an approval or commitment to develop the project.
+
+The amount of detail should be proportionate to the project's complexity, potential impact, and risks. Early-stage proposals may identify unanswered questions rather than claim certainty.
 
 ---
 
 # Table of Contents
 
-## Main sections
+## Main Sections
 
 1. [Proposal Information](#1-proposal-information)
 2. [Executive Summary](#2-executive-summary)
@@ -52,152 +57,25 @@ It may be used for software applications, improvements to existing projects, edu
 19. [Review and Decision Record](#19-review-and-decision-record)
 20. [Proposal History](#20-proposal-history)
 
-## Detailed navigation
-
-<details>
-<summary>Sections 1–5: Proposal and solution</summary>
-
-**1. Proposal Information**
-- [1.1 Project name](#11-project-name)
-- [1.2 Short description](#12-short-description)
-- [1.3 Proposal identification](#13-proposal-identification)
-- [1.4 Proposer information](#14-proposer-information)
-- [1.5 Proposal classification](#15-proposal-classification)
-- [1.6 Proposal status](#16-proposal-status)
-
-**2. Executive Summary**
-
-**3. Problem and Opportunity**
-- [3.1 Problem statement](#31-problem-statement)
-- [3.2 Evidence and research](#32-evidence-and-research)
-- [3.3 Existing solutions](#33-existing-solutions)
-- [3.4 Why a new CIVORYNTH project may be justified](#34-why-a-new-civorynth-project-may-be-justified)
-
-**4. Intended Users and Beneficiaries**
-- [4.1 Primary audience](#41-primary-audience)
-- [4.2 Secondary audience](#42-secondary-audience)
-- [4.3 User needs](#43-user-needs)
-- [4.4 Accessibility and inclusion](#44-accessibility-and-inclusion)
-
-**5. Proposed Solution**
-- [5.1 Solution description](#51-solution-description)
-- [5.2 Core functionality](#52-core-functionality)
-- [5.3 Additional functionality](#53-additional-functionality)
-- [5.4 User experience](#54-user-experience)
-- [5.5 Online and offline behaviour](#55-online-and-offline-behaviour)
-
-</details>
-
-<details>
-<summary>Sections 6–10: Scope, technology, responsibility, and licensing</summary>
-
-**6. Project Scope and Boundaries**
-- [6.1 Initial scope](#61-initial-scope)
-- [6.2 Excluded functionality](#62-excluded-functionality)
-- [6.3 Future possibilities](#63-future-possibilities)
-- [6.4 Scope limitations](#64-scope-limitations)
-
-**7. Technical Feasibility and Architecture**
-- [7.1 Proposed platforms](#71-proposed-platforms)
-- [7.2 Proposed technologies](#72-proposed-technologies)
-- [7.3 Architecture](#73-architecture)
-- [7.4 Compatibility requirements](#74-compatibility-requirements)
-- [7.5 Technical uncertainties](#75-technical-uncertainties)
-
-**8. Data, Privacy, and Security**
-- [8.1 Data collection](#81-data-collection)
-- [8.2 Data minimisation](#82-data-minimisation)
-- [8.3 Privacy](#83-privacy)
-- [8.4 Security](#84-security)
-- [8.5 Data retention and deletion](#85-data-retention-and-deletion)
-
-**9. Safety, Ethics, and Responsible Use**
-- [9.1 Potential harm](#91-potential-harm)
-- [9.2 Risk reduction](#92-risk-reduction)
-- [9.3 Ethical alignment](#93-ethical-alignment)
-- [9.4 Conflicts of interest](#94-conflicts-of-interest)
-
-**10. Licensing and Intellectual Property**
-- [10.1 Proposed project licence](#101-proposed-project-licence)
-- [10.2 Third-party materials](#102-third-party-materials)
-- [10.3 Ownership and attribution](#103-ownership-and-attribution)
-
-</details>
-
-<details>
-<summary>Sections 11–15: Resources, development, maintenance, and impact</summary>
-
-**11. Resources and Development Capacity**
-- [11.1 Required skills](#111-required-skills)
-- [11.2 Development resources](#112-development-resources)
-- [11.3 Financial requirements](#113-financial-requirements)
-- [11.4 Development capacity](#114-development-capacity)
-
-**12. Development Plan**
-- [12.1 Proposed development phases](#121-proposed-development-phases)
-- [12.2 Initial milestone](#122-initial-milestone)
-- [12.3 Testing strategy](#123-testing-strategy)
-- [12.4 Completion criteria](#124-completion-criteria)
-
-**13. Maintenance and Long-Term Responsibility**
-- [13.1 Maintenance requirements](#131-maintenance-requirements)
-- [13.2 Responsible parties](#132-responsible-parties)
-- [13.3 Long-term viability](#133-long-term-viability)
-- [13.4 Discontinuation and handover](#134-discontinuation-and-handover)
-
-**14. Risks and Mitigation**
-
-**15. Expected Benefits and Impact**
-- [15.1 Expected benefits](#151-expected-benefits)
-- [15.2 Measuring usefulness](#152-measuring-usefulness)
-- [15.3 Potential limitations of impact](#153-potential-limitations-of-impact)
-
-</details>
-
-<details>
-<summary>Sections 16–20: Alternatives, submission, and review</summary>
-
-**16. Alternatives and Recommendation**
-
-**17. Supporting Material**
-
-**18. Final Proposal Checklist**
-- [Problem and purpose](#problem-and-purpose)
-- [Scope and feasibility](#scope-and-feasibility)
-- [Responsibility](#responsibility)
-- [Documentation](#documentation)
-
-**19. Review and Decision Record**
-- [19.1 Initial review](#191-initial-review)
-- [19.2 Evaluation](#192-evaluation)
-- [19.3 Review findings](#193-review-findings)
-- [19.4 Decision](#194-decision)
-- [19.5 Approval conditions](#195-approval-conditions)
-- [19.6 Next steps](#196-next-steps)
-
-**20. Proposal History**
-
-</details>
-
-[Important Notice](#important-notice) · [Return to the beginning](#civorynth-project-proposal-template)
-
 ---
 
 # 1. Proposal Information
 
-## 1.1 Project name
+## 1.1 Project Name
 
 **Required**
 
 [Proposed project name]
 
-## 1.2 Short description
+## 1.2 Short Description
 
 **Required**
 
-[Describe the project in two to five sentences. Explain what it is, what it does, and why it may be useful.]
+Describe the project in two to five sentences. Explain what it is, what it does, and why it may be useful.
 
-## 1.3 Proposal identification
+[Short project description]
+
+## 1.3 Proposal Identification
 
 **Optional**
 
@@ -205,7 +83,7 @@ It may be used for software applications, improvements to existing projects, edu
 - Proposed repository: [Repository name, if known]
 - Related proposal or project: [Link or reference, if applicable]
 
-## 1.4 Proposer information
+## 1.4 Proposer Information
 
 **Required**
 
@@ -215,7 +93,7 @@ It may be used for software applications, improvements to existing projects, edu
 
 Do not include unnecessary personal information.
 
-## 1.5 Proposal classification
+## 1.5 Proposal Classification
 
 **Required**
 
@@ -231,7 +109,7 @@ Choose the most appropriate category:
 - [ ] Documentation or knowledge project
 - [ ] Other: [Specify]
 
-## 1.6 Proposal status
+## 1.6 Proposal Status
 
 **Required**
 
@@ -268,6 +146,7 @@ Include:
 - Who is expected to benefit.
 - What solution is being proposed.
 - What makes the solution useful.
+- What evidence supports the need.
 - What resources or capabilities may be required.
 - What the intended first result would be.
 
@@ -281,7 +160,7 @@ Include:
 
 # 3. Problem and Opportunity
 
-## 3.1 Problem statement
+## 3.1 Problem Statement
 
 **Required**
 
@@ -298,11 +177,11 @@ Explain:
 
 [Describe the problem.]
 
-## 3.2 Evidence and research
+## 3.2 Evidence and Research
 
 **Required**
 
-Explain what supports the existence of this problem.
+Explain what supports the existence and significance of this problem.
 
 Possible evidence includes:
 
@@ -313,14 +192,21 @@ Possible evidence includes:
 - Observed accessibility barriers.
 - Relevant statistics from reliable sources.
 - Demonstrable practical difficulties.
+- Reports from relevant organisations or communities.
 
 **Evidence and references:**
 
 [Provide sources, observations, or findings.]
 
+**Research limitations and uncertainties:**
+
+[Identify limitations, unanswered questions, or areas requiring further research.]
+
 If the proposal is based primarily on an assumption, identify it as an assumption.
 
-## 3.3 Existing solutions
+The amount of research should be proportionate to the project's scope and potential consequences. Formal studies are not required for every proposal.
+
+## 3.3 Existing Solutions
 
 **Required**
 
@@ -332,13 +218,19 @@ For each important alternative, consider:
 - What does it do well?
 - What limitations remain?
 - Is it free, open source, or proprietary?
+- Is it actively maintained?
+- Are there accessibility or usability limitations?
 - Could CIVORYNTH contribute to or improve an existing solution instead of creating another one?
 
 **Existing alternatives:**
 
-[Describe relevant solutions.]
+[Describe relevant solutions and provide links.]
 
-## 3.4 Why a new CIVORYNTH project may be justified
+**Strengths and limitations:**
+
+[Summarise the relevant findings.]
+
+## 3.4 Why a New CIVORYNTH Project May Be Justified
 
 **Required**
 
@@ -351,6 +243,7 @@ Consider whether:
 - An existing open-source project could be supported instead.
 - The proposed work duplicates something already available.
 - CIVORYNTH has a realistic opportunity to contribute value.
+- The proposed approach is justified by the available evidence.
 
 **Justification:**
 
@@ -362,7 +255,7 @@ Consider whether:
 
 # 4. Intended Users and Beneficiaries
 
-## 4.1 Primary audience
+## 4.1 Primary Audience
 
 **Required**
 
@@ -385,13 +278,13 @@ Examples:
 
 [Identify the intended users.]
 
-## 4.2 Secondary audience
+## 4.2 Secondary Audience
 
 **Optional**
 
 [Identify other potential users or beneficiaries.]
 
-## 4.3 User needs
+## 4.3 User Needs
 
 **Required**
 
@@ -406,12 +299,13 @@ Consider:
 - Their accessibility needs.
 - Their likely internet availability.
 - Their privacy expectations.
+- Their language requirements.
 
 **User needs:**
 
 [Describe the needs.]
 
-## 4.4 Accessibility and inclusion
+## 4.4 Accessibility and Inclusion
 
 **Required**
 
@@ -427,6 +321,7 @@ Consider:
 - Different levels of technical experience.
 - Support for users with limited internet connectivity.
 - Compatibility with a reasonable range of devices.
+- Avoidance of unnecessary financial or technical barriers.
 
 **Accessibility considerations:**
 
@@ -438,7 +333,7 @@ Consider:
 
 # 5. Proposed Solution
 
-## 5.1 Solution description
+## 5.1 Solution Description
 
 **Required**
 
@@ -448,7 +343,7 @@ Describe the proposed solution and how it addresses the identified problem.
 
 [Explain the solution.]
 
-## 5.2 Core functionality
+## 5.2 Core Functionality
 
 **Required**
 
@@ -466,7 +361,7 @@ Use these importance levels:
 - **Important:** Valuable but not necessarily required initially.
 - **Future:** Considered for a later development stage.
 
-## 5.3 Additional functionality
+## 5.3 Additional Functionality
 
 **Optional**
 
@@ -476,7 +371,7 @@ List features that could be considered after the initial version.
 |---|---|---|
 | [Feature] | [Benefit] | [Future stage] |
 
-## 5.4 User experience
+## 5.4 User Experience
 
 **Required**
 
@@ -496,7 +391,7 @@ Consider:
 
 [Describe the intended experience.]
 
-## 5.5 Online and offline behaviour
+## 5.5 Online and Offline Behaviour
 
 **Required where relevant**
 
@@ -515,7 +410,7 @@ Do not promise offline functionality unless the technical design can support it.
 
 # 6. Project Scope and Boundaries
 
-## 6.1 Initial scope
+## 6.1 Initial Scope
 
 **Required**
 
@@ -527,7 +422,7 @@ Define exactly what the first development version is expected to include.
 - [Capability or deliverable]
 - [Capability or deliverable]
 
-## 6.2 Excluded functionality
+## 6.2 Excluded Functionality
 
 **Required**
 
@@ -539,7 +434,7 @@ Identify features or responsibilities that will not be included in the initial v
 - [Excluded responsibility]
 - [Excluded integration]
 
-## 6.3 Future possibilities
+## 6.3 Future Possibilities
 
 **Optional**
 
@@ -547,7 +442,7 @@ Describe ideas that may be considered later but are not part of the initial comm
 
 [Future possibilities.]
 
-## 6.4 Scope limitations
+## 6.4 Scope Limitations
 
 **Required**
 
@@ -573,7 +468,7 @@ Examples:
 
 # 7. Technical Feasibility and Architecture
 
-## 7.1 Proposed platforms
+## 7.1 Proposed Platforms
 
 **Required**
 
@@ -592,7 +487,7 @@ Identify the intended platforms.
 
 [Explain the intended support.]
 
-## 7.2 Proposed technologies
+## 7.2 Proposed Technologies
 
 **Required**
 
@@ -630,7 +525,7 @@ Consider:
 
 Architecture diagrams may be attached or linked when useful.
 
-## 7.4 Compatibility requirements
+## 7.4 Compatibility Requirements
 
 **Required**
 
@@ -649,7 +544,7 @@ Examples:
 
 [Specify requirements.]
 
-## 7.5 Technical uncertainties
+## 7.5 Technical Uncertainties
 
 **Required**
 
@@ -665,7 +560,7 @@ List technical questions that need investigation before substantial development 
 
 # 8. Data, Privacy, and Security
 
-## 8.1 Data collection
+## 8.1 Data Collection
 
 **Required**
 
@@ -677,7 +572,7 @@ Identify what information the project may collect, create, process, or store.
 
 If the project does not need to collect personal information, state that clearly.
 
-## 8.2 Data minimisation
+## 8.2 Data Minimisation
 
 **Required**
 
@@ -737,7 +632,7 @@ Examples include:
 
 Do not include exploitable vulnerability details in a public proposal. Sensitive security concerns should follow the CIVORYNTH Security Policy.
 
-## 8.5 Data retention and deletion
+## 8.5 Data Retention and Deletion
 
 **Required where applicable**
 
@@ -763,7 +658,7 @@ Explain:
 
 Every proposed project should be assessed for foreseeable harm and ethical concerns.
 
-## 9.1 Potential harm
+## 9.1 Potential Harm
 
 Identify possible ways the project could be misused or cause unintended harm.
 
@@ -782,7 +677,7 @@ Consider:
 
 [Describe the risks.]
 
-## 9.2 Risk reduction
+## 9.2 Risk Reduction
 
 Explain how identified risks could be reduced.
 
@@ -790,7 +685,7 @@ Explain how identified risks could be reduced.
 
 [Describe safeguards, limitations, or design decisions.]
 
-## 9.3 Ethical alignment
+## 9.3 Ethical Alignment
 
 Explain how the project aligns with CIVORYNTH's principles:
 
@@ -811,7 +706,7 @@ Explain how the project aligns with CIVORYNTH's principles:
 
 [Explain the project's alignment and any concerns.]
 
-## 9.4 Conflicts of interest
+## 9.4 Conflicts of Interest
 
 **Required**
 
@@ -829,7 +724,7 @@ Disclose any relevant personal, organisational, or financial interests that coul
 
 **Required**
 
-## 10.1 Proposed project licence
+## 10.1 Proposed Project Licence
 
 Identify the intended licence.
 
@@ -841,7 +736,7 @@ Identify the intended licence.
 
 The appropriate licence depends on the type of project and its distribution model. CIVORYNTH's Licensing Policy provides the organisation's initial guidance.
 
-## 10.2 Third-party materials
+## 10.2 Third-Party Materials
 
 Identify any external materials that may be used.
 
@@ -862,7 +757,7 @@ Examples:
 
 Do not assume that publicly accessible material is free to copy, modify, or redistribute.
 
-## 10.3 Ownership and attribution
+## 10.3 Ownership and Attribution
 
 Explain:
 
@@ -882,7 +777,7 @@ Explain:
 
 # 11. Resources and Development Capacity
 
-## 11.1 Required skills
+## 11.1 Required Skills
 
 **Required**
 
@@ -904,7 +799,7 @@ Examples:
 |---|---|---|
 | [Skill] | [Essential/Important/Optional] | [Available/Needed/Unknown] |
 
-## 11.2 Development resources
+## 11.2 Development Resources
 
 **Required**
 
@@ -924,7 +819,7 @@ Consider:
 
 [Describe the requirements.]
 
-## 11.3 Financial requirements
+## 11.3 Financial Requirements
 
 **Required**
 
@@ -938,7 +833,7 @@ CIVORYNTH should favour free and open-source tools where suitable and avoid crea
 
 If no funding is required, state that explicitly.
 
-## 11.4 Development capacity
+## 11.4 Development Capacity
 
 **Required**
 
@@ -956,7 +851,7 @@ A project should not be approved for immediate development solely because its id
 
 # 12. Development Plan
 
-## 12.1 Proposed development phases
+## 12.1 Proposed Development Phases
 
 **Required**
 
@@ -970,7 +865,7 @@ Divide the project into manageable phases.
 
 Phases should be based on achievable outcomes rather than arbitrary deadlines.
 
-## 12.2 Initial milestone
+## 12.2 Initial Milestone
 
 **Required**
 
@@ -980,7 +875,7 @@ Identify the first meaningful result that would demonstrate progress.
 
 [Describe the first milestone.]
 
-## 12.3 Testing strategy
+## 12.3 Testing Strategy
 
 **Required**
 
@@ -1001,7 +896,7 @@ Consider:
 
 [Describe the plan.]
 
-## 12.4 Completion criteria
+## 12.4 Completion Criteria
 
 **Required**
 
@@ -1031,7 +926,7 @@ Examples:
 
 A project should be considered in terms of its entire lifecycle, not only its initial development.
 
-## 13.1 Maintenance requirements
+## 13.1 Maintenance Requirements
 
 Explain what ongoing work may be necessary.
 
@@ -1050,7 +945,7 @@ Consider:
 
 [Describe the expected work.]
 
-## 13.2 Responsible parties
+## 13.2 Responsible Parties
 
 Identify who is expected to coordinate development and maintenance.
 
@@ -1060,7 +955,7 @@ Identify who is expected to coordinate development and maintenance.
 
 Do not assign responsibilities to people without their agreement.
 
-## 13.3 Long-term viability
+## 13.3 Long-Term Viability
 
 Explain whether the project can remain useful and maintainable with the resources likely to be available.
 
@@ -1068,7 +963,7 @@ Explain whether the project can remain useful and maintainable with the resource
 
 [Describe the assessment.]
 
-## 13.4 Discontinuation and handover
+## 13.4 Discontinuation and Handover
 
 Explain what should happen if the project can no longer be maintained.
 
@@ -1126,11 +1021,20 @@ Risks should be reassessed when important project assumptions change.
 
 Explain what useful difference the project is expected to make.
 
-## 15.1 Expected benefits
+## 15.1 Expected Benefits
 
-[Describe the expected benefits for users and the wider community.]
+Describe:
 
-## 15.2 Measuring usefulness
+- The expected benefits for users.
+- The problem or need the project may help address.
+- The potential value to the wider community.
+- Any expected improvements over existing alternatives.
+
+**Expected benefits:**
+
+[Describe the expected benefits.]
+
+## 15.2 Measuring Usefulness
 
 Identify how CIVORYNTH could evaluate whether the project is achieving its intended purpose.
 
@@ -1147,13 +1051,25 @@ Possible measures include:
 
 Avoid treating downloads, registrations, or popularity as the only measures of success.
 
+| Intended outcome | Possible measure | How it could be assessed |
+|---|---|---|
+| [Outcome] | [Measure] | [Assessment method] |
+| [Outcome] | [Measure] | [Assessment method] |
+
 **Proposed measures:**
 
 [Identify suitable indicators.]
 
-## 15.3 Potential limitations of impact
+## 15.3 Potential Limitations of Impact
 
-Explain what the project cannot reasonably promise or solve.
+Explain:
+
+- What the project cannot reasonably promise or solve.
+- Which outcomes depend on external factors.
+- What uncertainties may affect its usefulness.
+- Which groups or situations may not benefit equally.
+
+**Limitations:**
 
 [Describe limitations.]
 
@@ -1179,7 +1095,11 @@ Possible alternatives:
 
 **Alternatives considered:**
 
-[Describe the alternatives.]
+[Describe the alternatives and their advantages or disadvantages.]
+
+**Opportunity cost:**
+
+[Explain what other useful work might be delayed or displaced if this project is prioritised.]
 
 **Proposer's recommendation:**
 
@@ -1222,14 +1142,16 @@ Ensure that shared materials can legally and appropriately be distributed.
 
 Before submitting, review the following.
 
-### Problem and purpose
+### Problem and Purpose
 
 - [ ] The problem is clearly explained.
 - [ ] The intended beneficiaries are identified.
 - [ ] There is a reasonable justification for the project.
 - [ ] Existing alternatives have been considered.
+- [ ] Supporting evidence and research are provided where available.
+- [ ] Assumptions and uncertainties are identified.
 
-### Scope and feasibility
+### Scope and Feasibility
 
 - [ ] The proposed solution is understandable.
 - [ ] Essential and future features are distinguished.
@@ -1238,15 +1160,23 @@ Before submitting, review the following.
 - [ ] Financial requirements have been identified.
 - [ ] The initial development scope is realistic.
 
+### Beneficiaries and Outcomes
+
+- [ ] Intended users and their needs are described.
+- [ ] Accessibility and inclusion have been considered.
+- [ ] Expected benefits are explained.
+- [ ] Intended outcomes can be evaluated where practical.
+- [ ] Limitations of expected impact are identified.
+
 ### Responsibility
 
 - [ ] Privacy and data handling have been considered.
 - [ ] Security risks have been considered.
-- [ ] Accessibility has been considered.
 - [ ] Safety and potential misuse have been considered.
 - [ ] Licensing and third-party materials have been considered.
 - [ ] Maintenance responsibilities have been considered.
 - [ ] Significant risks have been documented.
+- [ ] Conflicts of interest have been disclosed where relevant.
 
 ### Documentation
 
@@ -1254,6 +1184,7 @@ Before submitting, review the following.
 - [ ] Unknown information is clearly identified.
 - [ ] Supporting references are provided where useful.
 - [ ] No confidential information has been included.
+- [ ] Alternatives have been considered.
 - [ ] The proposal is ready for review.
 
 [↑ Back to Table of Contents](#table-of-contents)
@@ -1264,7 +1195,7 @@ Before submitting, review the following.
 
 *This section is completed by the responsible CIVORYNTH coordinator or authorised reviewer, not by the proposer unless specifically requested.*
 
-## 19.1 Initial review
+## 19.1 Initial Review
 
 - Review date: [YYYY-MM-DD]
 - Reviewer: [Name or role]
@@ -1272,20 +1203,23 @@ Before submitting, review the following.
 
 ## 19.2 Evaluation
 
+Use the CIVORYNTH Project Evaluation Scorecard for the structured assessment.
+
 | Evaluation area | Assessment | Comments |
 |---|---|---|
-| Alignment with CIVORYNTH's mission | [Strong/Moderate/Weak/Unknown] | [Comments] |
-| Genuine user need | [Strong/Moderate/Weak/Unknown] | [Comments] |
-| Expected usefulness | [Strong/Moderate/Weak/Unknown] | [Comments] |
-| Technical feasibility | [Strong/Moderate/Weak/Unknown] | [Comments] |
-| Resource availability | [Strong/Moderate/Weak/Unknown] | [Comments] |
-| Privacy and security | [Acceptable/Needs work/Unresolved] | [Comments] |
-| Accessibility and inclusion | [Acceptable/Needs work/Unresolved] | [Comments] |
-| Licensing and intellectual property | [Acceptable/Needs work/Unresolved] | [Comments] |
-| Safety and ethical alignment | [Acceptable/Needs work/Unresolved] | [Comments] |
-| Long-term maintenance | [Strong/Moderate/Weak/Unknown] | [Comments] |
+| Beneficial impact | [Strong/Moderate/Weak/Insufficient information] | [Comments] |
+| Alignment with CIVORYNTH | [Strong/Moderate/Weak/Insufficient information] | [Comments] |
+| Feasibility | [Strong/Moderate/Weak/Insufficient information] | [Comments] |
+| Accessibility and inclusiveness | [Strong/Moderate/Weak/Insufficient information] | [Comments] |
+| Responsibility and risk | [Strong/Moderate/Weak/Insufficient information] | [Comments] |
+| Sustainability and long-term value | [Strong/Moderate/Weak/Insufficient information] | [Comments] |
+| Understanding beneficiaries | [Strong/Moderate/Weak/Insufficient information] | [Comments] |
+| Measurable outcomes | [Strong/Moderate/Weak/Insufficient information] | [Comments] |
+| Opportunity cost and prioritisation | [Strong/Moderate/Weak/Insufficient information] | [Comments] |
 
-## 19.3 Review findings
+**Scorecard reference:** [Link to completed scorecard]
+
+## 19.3 Review Findings
 
 **Strengths:**
 
@@ -1325,7 +1259,7 @@ Select the outcome that reflects the actual decision.
 
 **Relevant discussion or decision record:** [Link]
 
-## 19.5 Approval conditions
+## 19.5 Approval Conditions
 
 If the proposal is approved, document any conditions.
 
@@ -1343,7 +1277,7 @@ Examples:
 
 [List conditions or write "None".]
 
-## 19.6 Next steps
+## 19.6 Next Steps
 
 | Action | Responsible person | Target date or condition | Status |
 |---|---|---|---|
@@ -1362,6 +1296,7 @@ Record significant changes and decisions.
 | Version | Date | Author or responsible person | Description |
 |---|---|---|---|
 | 1.0 | [YYYY-MM-DD] | [Name or role] | Initial proposal |
+| 1.1 | December 2026 | CIVORYNTH | Updated template to align with the revised project selection criteria and evaluation scorecard. |
 
 [↑ Back to Table of Contents](#table-of-contents)
 
@@ -1371,7 +1306,9 @@ Record significant changes and decisions.
 
 Submitting a project proposal does not guarantee acceptance, funding, development, publication, or long-term maintenance.
 
-CIVORYNTH evaluates proposals according to their usefulness, feasibility, expected impact, resource requirements, risks, ethical alignment, and consistency with organisational principles.
+CIVORYNTH evaluates proposals according to their usefulness, feasibility, expected impact, resource requirements, risks, ethical alignment, supporting evidence, and consistency with organisational principles.
+
+Acceptance for further planning does not constitute approval to begin development. Development should only proceed after the appropriate decision and planning steps have been completed.
 
 During its initial stage, the founder coordinates organisational and project decisions in accordance with the CIVORYNTH Governance Policy. As the organisation develops, community participation may increase through documented governance arrangements.
 
@@ -1385,6 +1322,8 @@ For additional guidance, consult:
 - [CIVORYNTH Licensing Policy](LICENSING.md)
 - [CIVORYNTH Security Policy](SECURITY.md)
 - [CIVORYNTH Development Roadmap](ROADMAP.md)
+- [CIVORYNTH Project Selection Criteria](PROJECT_SELECTION_CRITERIA.md)
+- [CIVORYNTH Project Evaluation Scorecard](PROJECT_EVALUATION_SCORECARD.md)
 
 ---
 
