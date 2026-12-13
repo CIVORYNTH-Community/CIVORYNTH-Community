@@ -2,7 +2,7 @@
 
 **Organisation:** CIVORYNTH  
 **Document:** Project Proposal Template  
-**Version:** 1.1  
+**Version:** 1.2  
 **Status:** Updated template  
 **Last updated:** December 2026
 
@@ -23,12 +23,14 @@ It may be used for software applications, improvements to existing projects, edu
 - Complete optional sections when relevant.
 - If information is unknown, state that it is unknown rather than inventing an answer.
 - Provide credible evidence and references where useful.
-- Distinguish verified findings from assumptions.
+- Distinguish verified findings from assumptions, estimates, and opinions.
 - Do not include passwords, access tokens, private information, or confidential security details.
 - Do not present proposed work as approved or completed work.
 - A proposal is a request for consideration, not an approval or commitment to develop the project.
 
-The amount of detail should be proportionate to the project's complexity, potential impact, and risks. Early-stage proposals may identify unanswered questions rather than claim certainty.
+The amount of detail should be proportionate to the project's complexity, potential impact, and risks. Early-stage proposals may identify unanswered questions and recommend further research before a solution is selected.
+
+A proposal may request **research or discovery only**. Such a proposal does not need to present an implementation-ready solution.
 
 ---
 
@@ -71,7 +73,7 @@ The amount of detail should be proportionate to the project's complexity, potent
 
 **Required**
 
-Describe the project in two to five sentences. Explain what it is, what it does, and why it may be useful.
+Describe the proposal in two to five sentences. Explain what it concerns, what it aims to accomplish, and why it may be useful.
 
 [Short project description]
 
@@ -102,7 +104,7 @@ Choose the most appropriate category:
 - [ ] New software application
 - [ ] Existing software improvement
 - [ ] Educational resource
-- [ ] Research initiative
+- [ ] Research and discovery initiative
 - [ ] Productivity or creativity tool
 - [ ] Accessibility or inclusion initiative
 - [ ] Community development initiative
@@ -120,7 +122,7 @@ Possible statuses during evaluation:
 - Proposed
 - Under review
 - Revision requested
-- Accepted for planning
+- Accepted for further planning
 - Approved for development
 - Deferred
 - Declined
@@ -129,6 +131,8 @@ Possible statuses during evaluation:
 - Cancelled
 
 A status must reflect an actual decision. Submission alone does not constitute approval.
+
+Acceptance for further planning is not the same as approval to begin development.
 
 [↑ Back to Table of Contents](#table-of-contents)
 
@@ -140,15 +144,16 @@ A status must reflect an actual decision. Submission alone does not constitute a
 
 Provide a concise overview that allows someone to understand the proposal without reading the entire document.
 
-Include:
+Include, where applicable:
 
-- What problem the project addresses.
+- What problem or opportunity the proposal addresses.
 - Who is expected to benefit.
-- What solution is being proposed.
-- What makes the solution useful.
-- What evidence supports the need.
+- What approach or solution is being considered.
+- What makes the proposal potentially useful.
+- What evidence supports the identified need.
 - What resources or capabilities may be required.
 - What the intended first result would be.
+- Whether further research is needed before implementation.
 
 **Summary:**
 
@@ -164,7 +169,7 @@ Include:
 
 **Required**
 
-Describe the problem, unmet need, or opportunity that the project intends to address.
+Describe the problem, unmet need, or opportunity that the proposal intends to address.
 
 Explain:
 
@@ -181,7 +186,7 @@ Explain:
 
 **Required**
 
-Explain what supports the existence and significance of this problem.
+Explain what supports the existence and significance of the identified problem.
 
 Possible evidence includes:
 
@@ -196,21 +201,32 @@ Possible evidence includes:
 
 **Evidence and references:**
 
-[Provide sources, observations, or findings.]
+[Provide sources, observations, or findings. Include links and publication dates where available.]
+
+**Research methods:**
+
+[Explain how the information was gathered, if applicable.]
 
 **Research limitations and uncertainties:**
 
 [Identify limitations, unanswered questions, or areas requiring further research.]
 
-If the proposal is based primarily on an assumption, identify it as an assumption.
+Distinguish between:
 
-The amount of research should be proportionate to the project's scope and potential consequences. Formal studies are not required for every proposal.
+- **Verified findings:** Supported by the evidence provided.
+- **Assumptions:** Beliefs that have not yet been adequately verified.
+- **Estimates:** Approximate figures or predictions.
+- **Unknowns:** Information that is not currently available.
+
+The amount of research should be proportionate to the proposal's scope and potential consequences. Formal studies are not required for every proposal.
+
+Do not claim that surveys, interviews, or other research were conducted if they were not.
 
 ## 3.3 Existing Solutions
 
 **Required**
 
-Identify relevant existing solutions, if any.
+Identify relevant existing solutions, if any. Consider software, services, educational resources, community initiatives, and non-digital approaches.
 
 For each important alternative, consider:
 
@@ -230,11 +246,11 @@ For each important alternative, consider:
 
 [Summarise the relevant findings.]
 
-## 3.4 Why a New CIVORYNTH Project May Be Justified
+## 3.4 Why a CIVORYNTH Contribution May Be Justified
 
 **Required**
 
-Explain why the proposed project should exist within CIVORYNTH.
+Explain why the proposed work may be appropriate for CIVORYNTH.
 
 Consider whether:
 
@@ -288,7 +304,7 @@ Examples:
 
 **Required**
 
-Explain what the intended users need the project to accomplish.
+Explain what the intended users need the proposed work to accomplish.
 
 Consider:
 
@@ -305,11 +321,17 @@ Consider:
 
 [Describe the needs.]
 
+**How these needs are understood:**
+
+[Explain whether the needs are supported by research, public feedback, direct observation, or assumptions that still require validation.]
+
+Do not present assumed user preferences as established facts.
+
 ## 4.4 Accessibility and Inclusion
 
 **Required**
 
-Explain how the project will avoid unnecessarily excluding people.
+Explain how the proposed work will avoid unnecessarily excluding people.
 
 Consider:
 
@@ -335,45 +357,49 @@ Consider:
 
 ## 5.1 Solution Description
 
+**Required where applicable**
+
+Describe the proposed solution and how it may address the identified problem.
+
+For research-only proposals, explain the proposed research approach instead of inventing an implementation.
+
+**Proposed approach:**
+
+[Explain the solution or research approach.]
+
+## 5.2 Core Functionality or Deliverables
+
 **Required**
 
-Describe the proposed solution and how it addresses the identified problem.
+For development proposals, list the essential capabilities needed for the first useful version.
 
-**Proposed solution:**
+For research proposals, list the expected research outputs.
 
-[Explain the solution.]
-
-## 5.2 Core Functionality
-
-**Required**
-
-List the essential capabilities needed for the first useful version.
-
-| Feature | Description | Importance |
+| Feature or deliverable | Description | Importance |
 |---|---|---|
-| [Feature 1] | [What it does] | Essential |
-| [Feature 2] | [What it does] | Essential |
-| [Feature 3] | [What it does] | Important |
+| [Item 1] | [What it does or provides] | Essential |
+| [Item 2] | [What it does or provides] | Essential |
+| [Item 3] | [What it does or provides] | Important |
 
 Use these importance levels:
 
-- **Essential:** Required for the first useful version.
+- **Essential:** Required for the first useful result.
 - **Important:** Valuable but not necessarily required initially.
-- **Future:** Considered for a later development stage.
+- **Future:** Considered for a later stage.
 
-## 5.3 Additional Functionality
+## 5.3 Additional Functionality or Future Deliverables
 
 **Optional**
 
-List features that could be considered after the initial version.
+List features or outputs that could be considered after the initial stage.
 
-| Feature | Intended benefit | Possible development stage |
+| Feature or deliverable | Intended benefit | Possible stage |
 |---|---|---|
-| [Feature] | [Benefit] | [Future stage] |
+| [Item] | [Benefit] | [Future stage] |
 
 ## 5.4 User Experience
 
-**Required**
+**Required for user-facing projects**
 
 Describe how users are expected to interact with the project.
 
@@ -402,7 +428,7 @@ Explain which features require internet access and which should work offline.
 | [Function 1] | [Yes/No/Partial] | [Yes/No/Partial] | [Details] |
 | [Function 2] | [Yes/No/Partial] | [Yes/No/Partial] | [Details] |
 
-Do not promise offline functionality unless the technical design can support it.
+Do not promise offline functionality unless the proposed design can support it.
 
 [↑ Back to Table of Contents](#table-of-contents)
 
@@ -414,23 +440,25 @@ Do not promise offline functionality unless the technical design can support it.
 
 **Required**
 
-Define exactly what the first development version is expected to include.
+Define exactly what the first stage is expected to include.
+
+For a research-only proposal, define the boundaries of the research rather than a software release.
 
 **Included:**
 
-- [Capability or deliverable]
-- [Capability or deliverable]
-- [Capability or deliverable]
+- [Capability, research activity, or deliverable]
+- [Capability, research activity, or deliverable]
+- [Capability, research activity, or deliverable]
 
-## 6.2 Excluded Functionality
+## 6.2 Excluded Functionality or Activities
 
 **Required**
 
-Identify features or responsibilities that will not be included in the initial version.
+Identify features, activities, or responsibilities that will not be included in the initial stage.
 
 **Not included:**
 
-- [Excluded feature]
+- [Excluded feature or activity]
 - [Excluded responsibility]
 - [Excluded integration]
 
@@ -446,7 +474,7 @@ Describe ideas that may be considered later but are not part of the initial comm
 
 **Required**
 
-Identify practical limitations that may affect the project.
+Identify practical limitations that may affect the proposal.
 
 Examples:
 
@@ -470,7 +498,7 @@ Examples:
 
 ## 7.1 Proposed Platforms
 
-**Required**
+**Required for software proposals**
 
 Identify the intended platforms.
 
@@ -482,6 +510,7 @@ Identify the intended platforms.
 - [ ] Web
 - [ ] Cross-platform
 - [ ] Other: [Specify]
+- [ ] Not yet determined
 
 **Platform details:**
 
@@ -489,7 +518,7 @@ Identify the intended platforms.
 
 ## 7.2 Proposed Technologies
 
-**Required**
+**Required where known**
 
 List technologies that may be suitable for development.
 
@@ -523,11 +552,11 @@ Consider:
 
 [Describe the proposed structure.]
 
-Architecture diagrams may be attached or linked when useful.
+Architecture diagrams may be attached or linked when useful. Early-stage proposals may identify architecture questions that still need investigation.
 
 ## 7.4 Compatibility Requirements
 
-**Required**
+**Required where applicable**
 
 Identify important compatibility requirements.
 
@@ -571,6 +600,8 @@ Identify what information the project may collect, create, process, or store.
 | [Data] | [Purpose] | [Location] | [Yes/No/Unknown] |
 
 If the project does not need to collect personal information, state that clearly.
+
+If data handling has not yet been determined, identify it as an open question.
 
 ## 8.2 Data Minimisation
 
@@ -656,11 +687,11 @@ Explain:
 
 **Required**
 
-Every proposed project should be assessed for foreseeable harm and ethical concerns.
+Every proposal should be assessed for foreseeable harm and ethical concerns.
 
 ## 9.1 Potential Harm
 
-Identify possible ways the project could be misused or cause unintended harm.
+Identify possible ways the proposed work could be misused or cause unintended harm.
 
 Consider:
 
@@ -687,7 +718,7 @@ Explain how identified risks could be reduced.
 
 ## 9.3 Ethical Alignment
 
-Explain how the project aligns with CIVORYNTH's principles:
+Explain how the proposal aligns with CIVORYNTH's principles:
 
 - Honesty and integrity.
 - Fairness and respect.
@@ -704,7 +735,7 @@ Explain how the project aligns with CIVORYNTH's principles:
 
 **Ethical considerations:**
 
-[Explain the project's alignment and any concerns.]
+[Explain the proposal's alignment and any concerns.]
 
 ## 9.4 Conflicts of Interest
 
@@ -726,7 +757,7 @@ Disclose any relevant personal, organisational, or financial interests that coul
 
 ## 10.1 Proposed Project Licence
 
-Identify the intended licence.
+Identify the intended licence, if known.
 
 - [ ] Apache License 2.0
 - [ ] GNU General Public License version 3.0
@@ -735,6 +766,8 @@ Identify the intended licence.
 - [ ] Not yet determined
 
 The appropriate licence depends on the type of project and its distribution model. CIVORYNTH's Licensing Policy provides the organisation's initial guidance.
+
+Do not select a licence without considering the project's content, dependencies, and intended use.
 
 ## 10.2 Third-Party Materials
 
@@ -781,7 +814,7 @@ Explain:
 
 **Required**
 
-Identify the skills needed to develop and maintain the project.
+Identify the skills needed to complete and maintain the proposed work.
 
 Examples:
 
@@ -829,7 +862,9 @@ Estimate any financial requirements.
 |---|---:|---|---|
 | [Expense] | [Amount] | [Yes/No] | [Alternative] |
 
-CIVORYNTH should favour free and open-source tools where suitable and avoid creating financial commitments without a clear justification and appropriate approval.
+CIVORYNTH should favour free and open-source tools where suitable and avoid creating financial commitments without clear justification and appropriate approval.
+
+Include recurring costs, not only initial expenses.
 
 If no funding is required, state that explicitly.
 
@@ -837,13 +872,13 @@ If no funding is required, state that explicitly.
 
 **Required**
 
-Explain whether the project can realistically be developed with the currently available people, skills, time, and resources.
+Explain whether the proposal can realistically be completed with the currently available people, skills, time, and resources.
 
 **Capacity assessment:**
 
 [Describe the assessment.]
 
-A project should not be approved for immediate development solely because its idea is attractive.
+A project should not be approved for immediate development solely because its idea is attractive. Availability and willingness to take on responsibilities should be established before commitments are made.
 
 [↑ Back to Table of Contents](#table-of-contents)
 
@@ -851,17 +886,19 @@ A project should not be approved for immediate development solely because its id
 
 # 12. Development Plan
 
-## 12.1 Proposed Development Phases
+## 12.1 Proposed Phases
 
-**Required**
+**Required where applicable**
 
-Divide the project into manageable phases.
+Divide the proposed work into manageable phases.
 
 | Phase | Main objectives | Expected deliverables | Dependencies |
 |---|---|---|---|
 | Phase 1 | [Objective] | [Deliverable] | [Dependencies] |
 | Phase 2 | [Objective] | [Deliverable] | [Dependencies] |
 | Phase 3 | [Objective] | [Deliverable] | [Dependencies] |
+
+For research proposals, phases may include problem investigation, comparison of existing solutions, feasibility assessment, and preparation of findings.
 
 Phases should be based on achievable outcomes rather than arbitrary deadlines.
 
@@ -875,11 +912,11 @@ Identify the first meaningful result that would demonstrate progress.
 
 [Describe the first milestone.]
 
-## 12.3 Testing Strategy
+## 12.3 Testing or Validation Strategy
 
 **Required**
 
-Explain how the project will be tested.
+Explain how the proposed work or findings will be tested or validated.
 
 Consider:
 
@@ -890,9 +927,11 @@ Consider:
 - Security review.
 - Performance testing.
 - Offline behaviour.
+- Research validation.
 - User feedback.
+- Independent review where appropriate.
 
-**Testing approach:**
+**Testing or validation approach:**
 
 [Describe the plan.]
 
@@ -900,7 +939,7 @@ Consider:
 
 **Required**
 
-Define what must be true before the initial version can be considered complete.
+Define what must be true before the initial stage can be considered complete.
 
 Examples:
 
@@ -910,7 +949,9 @@ Examples:
 - Required documentation exists.
 - Supported environments have been tested.
 - Known limitations are communicated.
-- The project has a realistic maintenance arrangement.
+- Research findings are documented with appropriate references.
+- Recommendations and unresolved questions are clearly recorded.
+- A realistic maintenance arrangement exists where ongoing maintenance is required.
 
 **Acceptance criteria:**
 
@@ -924,7 +965,7 @@ Examples:
 
 **Required**
 
-A project should be considered in terms of its entire lifecycle, not only its initial development.
+A proposal should consider the entire lifecycle of the work, not only its initial completion.
 
 ## 13.1 Maintenance Requirements
 
@@ -940,6 +981,7 @@ Consider:
 - User support.
 - Backups and infrastructure.
 - Accessibility improvements.
+- Updating research and references.
 
 **Maintenance requirements:**
 
@@ -947,7 +989,7 @@ Consider:
 
 ## 13.2 Responsible Parties
 
-Identify who is expected to coordinate development and maintenance.
+Identify who is proposed to coordinate development and maintenance.
 
 - Proposed project lead: [Name or role]
 - Proposed maintainer: [Name or role, if known]
@@ -988,12 +1030,12 @@ Consider:
 
 **Required**
 
-Identify significant risks before development begins.
+Identify significant risks before work begins.
 
 | Risk | Likelihood | Impact | Proposed mitigation |
 |---|---|---|---|
-| [Risk] | [Low/Medium/High/Unknown] | [Low/Medium/High] | [Mitigation] |
-| [Risk] | [Low/Medium/High/Unknown] | [Low/Medium/High] | [Mitigation] |
+| [Risk] | [Low/Medium/High/Unknown] | [Low/Medium/High/Unknown] | [Mitigation] |
+| [Risk] | [Low/Medium/High/Unknown] | [Low/Medium/High/Unknown] | [Mitigation] |
 
 Consider risks involving:
 
@@ -1008,6 +1050,9 @@ Consider risks involving:
 - Maintenance.
 - Legal or regulatory requirements.
 - Reputational harm.
+- Unverified assumptions.
+
+Where useful, identify who would monitor a risk and what conditions would require reassessment.
 
 Risks should be reassessed when important project assumptions change.
 
@@ -1019,14 +1064,14 @@ Risks should be reassessed when important project assumptions change.
 
 **Required**
 
-Explain what useful difference the project is expected to make.
+Explain what useful difference the proposal is expected to make.
 
 ## 15.1 Expected Benefits
 
 Describe:
 
 - The expected benefits for users.
-- The problem or need the project may help address.
+- The problem or need the proposal may help address.
 - The potential value to the wider community.
 - Any expected improvements over existing alternatives.
 
@@ -1036,7 +1081,7 @@ Describe:
 
 ## 15.2 Measuring Usefulness
 
-Identify how CIVORYNTH could evaluate whether the project is achieving its intended purpose.
+Identify how CIVORYNTH could evaluate whether the work is achieving its intended purpose.
 
 Possible measures include:
 
@@ -1048,6 +1093,7 @@ Possible measures include:
 - Documentation quality.
 - Adoption and continued use.
 - Demonstrable improvements over existing alternatives.
+- Completion and usefulness of research outputs.
 
 Avoid treating downloads, registrations, or popularity as the only measures of success.
 
@@ -1055,6 +1101,8 @@ Avoid treating downloads, registrations, or popularity as the only measures of s
 |---|---|---|
 | [Outcome] | [Measure] | [Assessment method] |
 | [Outcome] | [Measure] | [Assessment method] |
+
+Where practical, identify a baseline, target, and assessment timeframe. Do not invent numerical targets without a reasonable basis.
 
 **Proposed measures:**
 
@@ -1064,7 +1112,7 @@ Avoid treating downloads, registrations, or popularity as the only measures of s
 
 Explain:
 
-- What the project cannot reasonably promise or solve.
+- What the proposal cannot reasonably promise or solve.
 - Which outcomes depend on external factors.
 - What uncertainties may affect its usefulness.
 - Which groups or situations may not benefit equally.
@@ -1091,7 +1139,9 @@ Possible alternatives:
 - Develop a smaller prototype.
 - Conduct additional research.
 - Collaborate with an existing initiative.
+- Use or recommend an existing solution.
 - Defer the proposal until resources become available.
+- Take no action if the expected benefit does not justify the effort or risk.
 
 **Alternatives considered:**
 
@@ -1099,7 +1149,7 @@ Possible alternatives:
 
 **Opportunity cost:**
 
-[Explain what other useful work might be delayed or displaced if this project is prioritised.]
+[Explain what other useful work might be delayed or displaced if this proposal is prioritised.]
 
 **Proposer's recommendation:**
 
@@ -1127,12 +1177,13 @@ Examples:
 - Existing project comparisons.
 - Accessibility assessments.
 - Proof-of-concept results.
+- Research notes and methodology.
 
 **Supporting links and attachments:**
 
 [Add references.]
 
-Ensure that shared materials can legally and appropriately be distributed.
+Ensure that shared materials can legally and appropriately be distributed. Do not publish private or confidential information.
 
 [↑ Back to Table of Contents](#table-of-contents)
 
@@ -1144,25 +1195,27 @@ Before submitting, review the following.
 
 ### Problem and Purpose
 
-- [ ] The problem is clearly explained.
+- [ ] The problem or opportunity is clearly explained.
 - [ ] The intended beneficiaries are identified.
-- [ ] There is a reasonable justification for the project.
+- [ ] There is a reasonable justification for the proposed work.
 - [ ] Existing alternatives have been considered.
 - [ ] Supporting evidence and research are provided where available.
-- [ ] Assumptions and uncertainties are identified.
+- [ ] Verified findings are distinguished from assumptions.
+- [ ] Uncertainties and research limitations are identified.
 
 ### Scope and Feasibility
 
-- [ ] The proposed solution is understandable.
-- [ ] Essential and future features are distinguished.
-- [ ] Technical requirements have been considered.
-- [ ] Development capacity has been assessed.
+- [ ] The proposed approach is understandable.
+- [ ] Essential and future features or deliverables are distinguished.
+- [ ] Technical requirements have been considered where relevant.
+- [ ] Development or research capacity has been assessed.
 - [ ] Financial requirements have been identified.
-- [ ] The initial development scope is realistic.
+- [ ] The initial scope is realistic.
 
 ### Beneficiaries and Outcomes
 
 - [ ] Intended users and their needs are described.
+- [ ] The basis for understanding those needs is explained.
 - [ ] Accessibility and inclusion have been considered.
 - [ ] Expected benefits are explained.
 - [ ] Intended outcomes can be evaluated where practical.
@@ -1184,7 +1237,7 @@ Before submitting, review the following.
 - [ ] Unknown information is clearly identified.
 - [ ] Supporting references are provided where useful.
 - [ ] No confidential information has been included.
-- [ ] Alternatives have been considered.
+- [ ] Alternatives and opportunity costs have been considered.
 - [ ] The proposal is ready for review.
 
 [↑ Back to Table of Contents](#table-of-contents)
@@ -1205,7 +1258,7 @@ Before submitting, review the following.
 
 Use the CIVORYNTH Project Evaluation Scorecard for the structured assessment.
 
-| Evaluation area | Assessment | Comments |
+| Evaluation criterion | Assessment | Comments |
 |---|---|---|
 | Beneficial impact | [Strong/Moderate/Weak/Insufficient information] | [Comments] |
 | Alignment with CIVORYNTH | [Strong/Moderate/Weak/Insufficient information] | [Comments] |
@@ -1213,11 +1266,10 @@ Use the CIVORYNTH Project Evaluation Scorecard for the structured assessment.
 | Accessibility and inclusiveness | [Strong/Moderate/Weak/Insufficient information] | [Comments] |
 | Responsibility and risk | [Strong/Moderate/Weak/Insufficient information] | [Comments] |
 | Sustainability and long-term value | [Strong/Moderate/Weak/Insufficient information] | [Comments] |
-| Understanding beneficiaries | [Strong/Moderate/Weak/Insufficient information] | [Comments] |
-| Measurable outcomes | [Strong/Moderate/Weak/Insufficient information] | [Comments] |
-| Opportunity cost and prioritisation | [Strong/Moderate/Weak/Insufficient information] | [Comments] |
 
 **Scorecard reference:** [Link to completed scorecard]
+
+Beneficiary understanding, quality of evidence, measurable outcomes, and opportunity cost should be considered as supporting evidence when assessing the relevant scorecard criteria. They are not additional numerical criteria unless the scorecard is formally revised.
 
 ## 19.3 Review Findings
 
@@ -1259,6 +1311,8 @@ Select the outcome that reflects the actual decision.
 
 **Relevant discussion or decision record:** [Link]
 
+Acceptance for further planning permits additional investigation and preparation. It does not authorise development unless a separate development decision is recorded.
+
 ## 19.5 Approval Conditions
 
 If the proposal is approved, document any conditions.
@@ -1272,6 +1326,7 @@ Examples:
 - Identify a responsible maintainer.
 - Produce a prototype before full development.
 - Establish appropriate testing requirements.
+- Complete additional research.
 
 **Conditions:**
 
@@ -1295,8 +1350,9 @@ Record significant changes and decisions.
 
 | Version | Date | Author or responsible person | Description |
 |---|---|---|---|
-| 1.0 | [YYYY-MM-DD] | [Name or role] | Initial proposal |
-| 1.1 | December 2026 | CIVORYNTH | Updated template to align with the revised project selection criteria and evaluation scorecard. |
+| 1.0 | [YYYY-MM-DD] | [Name or role] | Initial proposal template |
+| 1.1 | December 2026 | CIVORYNTH | Added research evidence, alternatives, opportunity cost, and clearer proposal review guidance. |
+| 1.2 | December 2026 | CIVORYNTH | Clarified research-only proposals, proportionate requirements, evaluation alignment, and approval boundaries. |
 
 [↑ Back to Table of Contents](#table-of-contents)
 
