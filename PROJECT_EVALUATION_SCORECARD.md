@@ -1,19 +1,22 @@
 # CIVORYNTH Project Evaluation Scorecard
 
-**Document status:** Initial  
-**Version:** 1.0
+**Document status:** Updated  
+**Version:** 1.1  
+**Last updated:** December 2026
+
+---
 
 ## 1. Purpose
 
 This scorecard provides a consistent method for evaluating project proposals submitted to CIVORYNTH.
 
-It works alongside `PROJECT_SELECTION_CRITERIA.md` and helps reviewers assess proposals using defined criteria.
+It works alongside `PROJECT_SELECTION_CRITERIA.md` and helps reviewers assess proposals using defined criteria, available evidence, and documented reasoning.
 
-A score is a decision-support tool, not an automatic approval.
+A score is a decision-support tool, not an automatic approval. The final recommendation should also consider significant risks, unresolved concerns, available resources, and CIVORYNTH's governance arrangements.
 
 ## 2. Scoring Scale
 
-Each criterion receives a score from 1 to 5.
+Each evaluation criterion receives a score from 1 to 5.
 
 | Score | Rating | Description |
 |---|---|---|
@@ -21,10 +24,19 @@ Each criterion receives a score from 1 to 5.
 | 2 | Weak | Significant gaps or concerns remain. |
 | 3 | Adequate | The criterion is addressed, but improvements may be needed. |
 | 4 | Strong | The criterion is addressed clearly and convincingly. |
-| 5 | Excellent | The proposal addresses the criterion exceptionally well. |
+| 5 | Excellent | The proposal addresses the criterion exceptionally well, with strong supporting evidence where appropriate. |
+
+**Scoring guidance:**
+
+- Provide a brief explanation for every score.
+- Scores should reflect available evidence, not personal preference or unsupported assumptions.
+- Consider the project's scope, complexity, and potential impact.
+- Do not award high scores simply because a proposal is ambitious or well presented.
+- If there is insufficient information to evaluate a criterion, record **Insufficient information** rather than automatically assigning a score of 1.
+- Identify what additional information or research is needed before scoring can be completed.
 
 > [!NOTE]
-> Reviewers should provide a brief explanation for every score. Scores should reflect the evidence available, not personal preference or assumptions.
+> A score reflects the quality of the proposal and its supporting evidence at the time of evaluation. It does not guarantee that the project will achieve its intended outcomes.
 
 ## 3. Project Information
 
@@ -35,9 +47,58 @@ Each criterion receives a score from 1 to 5.
 - **Evaluation date:**
 - **Proposal version:**
 
-## 4. Evaluation Criteria
+## 4. Research and Evidence Review
 
-### 4.1 Beneficial Impact
+Before completing the evaluation, reviewers should examine the research supporting the proposal.
+
+### 4.1 Understanding the Problem
+
+- What specific problem or need does the project address?
+- Who experiences this problem?
+- How significant is the problem for the intended beneficiaries?
+- What evidence supports the existence of the problem?
+
+**Research findings:**
+
+[Summarise relevant findings]
+
+### 4.2 Existing Solutions
+
+- What solutions already exist?
+- Are there open-source projects addressing the same or similar problem?
+- What are their strengths and limitations?
+- Are there identifiable gaps or unmet needs?
+- Would improving or contributing to an existing project be more appropriate?
+
+**Existing solutions reviewed:**
+
+[List relevant projects, services, or approaches]
+
+**Identified gaps or opportunities:**
+
+[Explain what existing solutions do not adequately address]
+
+### 4.3 Evidence Quality
+
+- Are the sources relevant and credible?
+- Are important claims supported by evidence?
+- Have assumptions been distinguished from verified findings?
+- Are significant uncertainties or limitations documented?
+- Is additional research required?
+
+**Sources and evidence:**
+
+[List sources or provide links]
+
+**Evidence limitations:**
+
+[Describe limitations or uncertainties]
+
+## 5. Evaluation Criteria
+
+Each criterion receives a score from 1 to 5, with a brief explanation.
+
+### 5.1 Beneficial Impact
 
 **Score:** ___ / 5
 
@@ -46,12 +107,14 @@ Consider:
 - Does the project address a genuine need or problem?
 - Could it provide meaningful value to individuals or communities?
 - Is its expected benefit clearly explained?
+- Is the potential impact supported by reasonable evidence?
+- Could the project produce unintended negative consequences?
 
 **Reviewer comments:**
 
-[Add explanation]
+[Explain the score and supporting evidence]
 
-### 4.2 Alignment with CIVORYNTH
+### 5.2 Alignment with CIVORYNTH
 
 **Score:** ___ / 5
 
@@ -60,12 +123,13 @@ Consider:
 - Does the project fit CIVORYNTH's mission and focus areas?
 - Does it support learning, creativity, knowledge, or practical problem-solving?
 - Is its purpose consistent with the organisation's principles?
+- Does it support responsible and beneficial collaboration?
 
 **Reviewer comments:**
 
-[Add explanation]
+[Explain the score]
 
-### 4.3 Feasibility
+### 5.3 Feasibility
 
 **Score:** ___ / 5
 
@@ -74,12 +138,14 @@ Consider:
 - Can the project realistically be developed?
 - Are the required skills, tools, and resources available?
 - Is the proposed scope manageable?
+- Are the technical requirements understood?
+- Are there simpler or more practical alternatives?
 
 **Reviewer comments:**
 
-[Add explanation]
+[Explain the score]
 
-### 4.4 Accessibility and Inclusiveness
+### 5.4 Accessibility and Inclusiveness
 
 **Score:** ___ / 5
 
@@ -88,12 +154,14 @@ Consider:
 - Can people with different backgrounds and abilities benefit?
 - Are accessibility needs considered?
 - Are unnecessary barriers to participation avoided?
+- Is the project usable by its intended audience?
+- Have relevant language, usability, and compatibility considerations been examined?
 
 **Reviewer comments:**
 
-[Add explanation]
+[Explain the score]
 
-### 4.5 Responsibility and Risk
+### 5.5 Responsibility and Risk
 
 **Score:** ___ / 5
 
@@ -102,12 +170,14 @@ Consider:
 - Have potential risks and unintended consequences been considered?
 - Does the project respect privacy, security, intellectual property, and applicable laws?
 - Can identified risks be reasonably addressed?
+- Are appropriate safeguards and limitations documented?
+- Does the project avoid enabling foreseeable harmful uses?
 
 **Reviewer comments:**
 
-[Add explanation]
+[Explain the score]
 
-### 4.6 Sustainability and Long-Term Value
+### 5.6 Sustainability and Long-Term Value
 
 **Score:** ___ / 5
 
@@ -116,12 +186,62 @@ Consider:
 - Could the project remain useful over time?
 - Can it be maintained with available resources?
 - Is there a reasonable plan for documentation, updates, and future contributions?
+- Are ongoing operational requirements understood?
+- Can maintenance responsibilities be handled realistically?
 
 **Reviewer comments:**
 
-[Add explanation]
+[Explain the score]
 
-## 5. Total Score
+### 5.7 Understanding Beneficiaries
+
+**Score:** ___ / 5
+
+Consider:
+
+- Are the intended beneficiaries clearly identified?
+- Have their needs and circumstances been considered?
+- Is there evidence that the proposed solution would be useful to them?
+- Have relevant feedback or perspectives been collected where practical?
+- Could the project unintentionally exclude or disadvantage certain groups?
+
+**Reviewer comments:**
+
+[Explain the score and available evidence]
+
+### 5.8 Measurable Outcomes
+
+**Score:** ___ / 5
+
+Consider:
+
+- Are the project's intended outcomes clearly defined?
+- Can progress or usefulness be evaluated?
+- Are appropriate measures available?
+- Can outcomes be assessed without collecting unnecessary personal information?
+- Can actual results be distinguished from assumptions or promotional claims?
+
+**Reviewer comments:**
+
+[Explain the score]
+
+### 5.9 Opportunity Cost and Prioritisation
+
+**Score:** ___ / 5
+
+Consider:
+
+- Are there other proposals addressing more significant needs?
+- Would contributing to an existing project provide greater value?
+- Does this proposal justify the resources it would require?
+- Would selecting this project prevent CIVORYNTH from pursuing a more useful opportunity?
+- Is its proposed priority supported by clear reasoning?
+
+**Reviewer comments:**
+
+[Explain the score]
+
+## 6. Total Score
 
 | Criterion | Score |
 |---|---:|
@@ -131,44 +251,69 @@ Consider:
 | Accessibility and Inclusiveness | ___ / 5 |
 | Responsibility and Risk | ___ / 5 |
 | Sustainability and Long-Term Value | ___ / 5 |
-| **Total** | **___ / 30** |
+| Understanding Beneficiaries | ___ / 5 |
+| Measurable Outcomes | ___ / 5 |
+| Opportunity Cost and Prioritisation | ___ / 5 |
+| **Total** | **___ / 45** |
 
-## 6. Risk Assessment
+**Evaluation completeness:**
 
-**Identified risks:**
+- [ ] All nine criteria have been evaluated.
+- [ ] Supporting explanations have been provided.
+- [ ] Research and evidence have been reviewed.
+- [ ] Any insufficient information has been documented.
+- [ ] Unresolved concerns have been identified.
+
+A total should only be calculated when all nine criteria have valid scores. If one or more criteria cannot yet be evaluated, record the assessment as incomplete.
+
+> [!IMPORTANT]
+> The total score helps organise evaluation but does not independently determine the final recommendation. A proposal with a high score may still be unsuitable if serious concerns remain unresolved.
+
+## 7. Risk Assessment
+
+### 7.1 Identified Risks
 
 [List relevant risks]
 
-**Potential consequences:**
+### 7.2 Potential Consequences
 
 [Describe possible consequences]
 
-**Proposed safeguards or mitigation measures:**
+### 7.3 Proposed Safeguards or Mitigation Measures
 
 [Describe how risks could be reduced or addressed]
 
-**Unresolved concerns:**
+### 7.4 Unresolved Concerns
 
 [List concerns that require further investigation]
 
-> [!WARNING]
-> A high total score does not automatically justify accepting a proposal. Serious unresolved safety, privacy, legal, security, or ethical concerns must be addressed before a positive recommendation is made.
+### 7.5 Risk Review Status
 
-## 7. Additional Considerations
+- [ ] No significant unresolved risks identified.
+- [ ] Identified risks appear manageable with proposed safeguards.
+- [ ] Additional investigation is required.
+- [ ] Serious concerns remain unresolved.
+
+> [!WARNING]
+> Serious unresolved safety, privacy, legal, security, or ethical concerns must be addressed before a positive recommendation is made, regardless of the total score.
+
+## 8. Additional Considerations
 
 Reviewers may also consider:
 
 - Availability of contributors and maintainers.
-- Existing projects with similar purposes.
 - Opportunities for collaboration.
 - Maintenance requirements and ongoing costs.
 - Dependencies on external services or resources.
+- Availability of relevant skills and expertise.
+- Potential for future improvements.
+- Whether another approach could provide greater value.
 
 **Additional comments:**
 
 [Add comments]
 
-## 8. Final Recommendation
+## 9. Final Recommendation
 
 Select one recommendation:
 
@@ -179,31 +324,50 @@ Select one recommendation:
 
 **Reason for recommendation:**
 
-[Explain the decision]
+[Explain the decision, referring to relevant scores, evidence, and concerns]
 
 **Required revisions or next steps:**
 
-[List any actions needed]
+[List actions needed]
 
-## 9. Review and Accountability
+**Further research required:**
+
+[List unanswered questions or information that should be collected]
+
+**Resource considerations:**
+
+[Describe relevant resource requirements or limitations]
+
+## 10. Review and Accountability
 
 - Evaluation should be fair and consistent.
 - Scores should be supported by clear explanations.
 - Relevant conflicts of interest should be disclosed.
 - Significant concerns should be documented.
+- Evidence and assumptions should be distinguished.
 - Final decisions should follow CIVORYNTH's governance arrangements.
+- Evaluation records should be handled responsibly.
 
 The scorecard does not independently approve projects, allocate resources, or guarantee development.
 
-## 10. Related Documents
+Accepting a proposal for further planning does not constitute approval to begin development.
+
+## 11. Related Documents
 
 - [Project Selection Criteria](PROJECT_SELECTION_CRITERIA.md)
 - [Project Proposal Template](PROJECT_PROPOSAL_TEMPLATE.md)
 - [Governance Policy](GOVERNANCE.md)
 - [Contributing Guidelines](CONTRIBUTING.md)
+- [Development Roadmap](ROADMAP.md)
 
-## 11. Review and Updates
+## 12. Review and Updates
 
 This scorecard may be revised as CIVORYNTH's project evaluation process develops.
 
-Changes should be documented transparently.
+Changes should be documented transparently and should reflect practical experience, research findings, and lessons learned from previous evaluations.
+
+---
+
+**CIVORYNTH**
+
+*Explore. Create. Improve.*
