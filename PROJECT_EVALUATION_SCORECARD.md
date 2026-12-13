@@ -1,7 +1,7 @@
 # CIVORYNTH Project Evaluation Scorecard
 
 **Document status:** Updated  
-**Version:** 1.2  
+**Version:** 1.3  
 **Last updated:** December 2026
 
 ---
@@ -12,7 +12,9 @@ This scorecard provides a consistent method for evaluating project proposals sub
 
 It works alongside `PROJECT_SELECTION_CRITERIA.md` and helps reviewers assess proposals using six defined criteria, available evidence, and documented reasoning.
 
-A score is a decision-support tool, not an automatic approval. The final recommendation should also consider significant risks, unresolved concerns, prioritisation, available resources, and CIVORYNTH's governance arrangements.
+A score is a decision-support tool, not an automatic approval. The final evaluation recommendation should also consider significant risks, unresolved concerns, prioritisation, available resources, and CIVORYNTH's governance arrangements.
+
+An evaluation recommendation to accept a proposal for further planning does not authorise development to begin. Development requires a separate readiness assessment and documented approval.
 
 ## 2. Scoring Scale
 
@@ -47,6 +49,7 @@ Each of the six evaluation criteria receives a score from 1 to 5.
 - **Reviewer:**
 - **Evaluation date:**
 - **Proposal version:**
+- **Evaluation record reference:**
 
 ## 4. Research and Evidence Review
 
@@ -177,6 +180,7 @@ Consider:
 - Does it support learning, creativity, knowledge, or practical problem-solving?
 - Is its purpose consistent with the organisation's principles?
 - Does it support responsible and beneficial collaboration?
+- Can it operate consistently with CIVORYNTH's applicable policies?
 
 **Reviewer comments:**
 
@@ -194,6 +198,7 @@ Consider:
 - Are the technical requirements sufficiently understood?
 - Can the project be developed within realistic limitations?
 - Are there simpler or more practical alternatives?
+- Is the expected work proportionate to available capacity?
 
 **Reviewer comments:**
 
@@ -229,6 +234,7 @@ Consider:
 - Does the project avoid enabling foreseeable harmful uses?
 - Are data collection and processing justified and proportionate?
 - Are relevant responsibilities understood?
+- Have relevant conflicts of interest been disclosed?
 
 **Reviewer comments:**
 
@@ -246,6 +252,7 @@ Consider:
 - Are ongoing operational requirements understood?
 - Are dependencies on external services or resources manageable?
 - Can maintenance responsibilities be handled realistically?
+- Is there a responsible approach to handover or discontinuation if maintenance becomes impossible?
 
 **Reviewer comments:**
 
@@ -321,6 +328,8 @@ Reviewers may also consider:
 - Potential for future improvements.
 - Whether another approach could provide greater value.
 - Whether the proposal is ready for further planning.
+- Whether suitable project leadership and responsibilities can be agreed.
+- Whether the project can satisfy CIVORYNTH's open-source licensing requirements.
 
 These considerations provide additional context for the recommendation. They are not separate scored criteria.
 
@@ -328,9 +337,104 @@ These considerations provide additional context for the recommendation. They are
 
 [Add comments]
 
-## 9. Final Recommendation
+## 9. Open-Source Licensing Review
 
-Select one recommendation:
+All projects established or hosted under CIVORYNTH must be open-source and use an appropriate recognised, documented licence.
+
+Licensing is a project requirement, not a seventh numerical scoring category. It should be reviewed separately from the six scored criteria.
+
+### 9.1 Proposed Licence
+
+**Proposed licence:**
+
+- [ ] Recognised open-source software licence.
+- [ ] Appropriate licence for documentation or other content.
+- [ ] Different licences may be needed for separate project components.
+- [ ] Not yet determined.
+- [ ] Further licensing investigation required.
+
+**Licence name or details:**
+
+[Specify the proposed licence or explain what remains to be determined]
+
+### 9.2 Licensing Considerations
+
+Reviewers should consider:
+
+- Is the proposed licence appropriate for the project's materials?
+- Is it a recognised open-source licence suitable for the intended use?
+- Are third-party materials compatible with the proposed licence?
+- Can required attribution and other licence obligations be met?
+- Have dependencies and their licence terms been examined?
+- Are ownership and contribution terms sufficiently clear?
+- Are different licences required for software, documentation, datasets, or other materials?
+
+**Licensing findings:**
+
+[Summarise the review]
+
+**Unresolved licensing questions:**
+
+[List questions requiring further investigation]
+
+### 9.3 Licensing Review Status
+
+- [ ] Appropriate licence selected and documented.
+- [ ] Licence selection appears suitable but requires confirmation.
+- [ ] Additional licensing research is required.
+- [ ] Third-party compatibility requires further review.
+- [ ] Licence has not yet been determined.
+
+A proposal may continue through research and planning while its licence is being investigated.
+
+However, the appropriate licence must be selected and documented before the project is established or hosted under CIVORYNTH, accepts contributions under CIVORYNTH, or begins development as a CIVORYNTH project.
+
+Projects that cannot satisfy CIVORYNTH's open-source requirements must not be approved for establishment or hosting under the organisation.
+
+For further information, consult the [Licensing Policy](LICENSING.md).
+
+## 10. Project Leadership and Responsibilities
+
+Project leadership and responsibilities should be considered during further planning and confirmed before development approval.
+
+### 10.1 Proposed Leadership Arrangement
+
+**Proposer's preference:**
+
+- [ ] Proposer wishes to be considered as project lead.
+- [ ] Proposer wishes to be considered as co-lead.
+- [ ] Another leadership arrangement is proposed.
+- [ ] Proposer is not seeking a leadership role.
+- [ ] Leadership arrangement has not yet been determined.
+
+**Proposed lead or co-leads, if known:**
+
+[Provide names or usernames]
+
+**Proposed responsibilities:**
+
+[Describe the expected responsibilities]
+
+### 10.2 Leadership Review
+
+Reviewers should consider:
+
+- Have the proposed lead or co-leads agreed to the arrangement?
+- Are the expected responsibilities clearly defined?
+- Is the proposed workload realistic?
+- Are responsibilities for decisions, communication, maintenance, and handover understood?
+- Is there a reasonable arrangement if the original lead becomes unavailable?
+- Are additional maintainers or contributors needed?
+
+**Leadership findings:**
+
+[Summarise the review]
+
+A proposer's preference does not automatically appoint them as project lead. Leadership arrangements must be agreed and documented before development approval.
+
+## 11. Final Evaluation Recommendation
+
+Select one evaluation recommendation:
 
 - [ ] **Accept for further planning**
 - [ ] **Request revisions**
@@ -339,7 +443,7 @@ Select one recommendation:
 
 **Reason for recommendation:**
 
-[Explain the decision, referring to relevant scores, evidence, and concerns]
+[Explain the recommendation, referring to relevant scores, evidence, and concerns]
 
 **Required revisions or next steps:**
 
@@ -357,7 +461,127 @@ Select one recommendation:
 
 [Explain how this proposal compares with other opportunities, where relevant]
 
-## 10. Review and Accountability
+**Licensing considerations:**
+
+[Summarise licence suitability, unresolved questions, or required actions]
+
+**Leadership considerations:**
+
+[Summarise the proposed leadership arrangement and any unresolved responsibilities]
+
+### 11.1 Meaning of the Evaluation Recommendation
+
+- **Accept for further planning** permits additional investigation and preparation only. It does not approve development, establish the project, appoint a lead, or promise resources.
+- **Request revisions** means the proposal needs changes or additional information before it can be evaluated further.
+- **Defer** means the proposal may be reconsidered when circumstances, evidence, priorities, or resources change.
+- **Reject** means the proposal does not currently meet CIVORYNTH's requirements. Reasons should be recorded where appropriate.
+
+The evaluation recommendation must not be recorded as final development approval.
+
+## 12. Development Readiness Assessment
+
+This section should be completed after further planning and before a final decision to approve development under CIVORYNTH.
+
+A proposal accepted for further planning does not automatically satisfy these requirements.
+
+### 12.1 Scope and Planning
+
+- [ ] Project purpose and intended outcomes are sufficiently defined.
+- [ ] Scope and boundaries are documented.
+- [ ] Technical requirements and proposed approach are sufficiently understood.
+- [ ] A realistic development plan is available.
+
+### 12.2 Licensing and Intellectual Property
+
+- [ ] An appropriate recognised open-source licence has been selected.
+- [ ] The licence is documented in the relevant project materials.
+- [ ] Third-party materials and dependencies have been reviewed.
+- [ ] Ownership, attribution, and contribution requirements are understood.
+
+### 12.3 Leadership and Responsibilities
+
+- [ ] Project lead or leadership arrangement has been agreed.
+- [ ] Responsibilities have been documented.
+- [ ] Available contributor capacity has been considered.
+- [ ] Maintenance and handover responsibilities have been considered.
+
+### 12.4 Resources and Feasibility
+
+- [ ] Required skills and resources have been assessed.
+- [ ] The proposed scope is realistic for available capacity.
+- [ ] Ongoing operational requirements have been considered.
+- [ ] Significant dependencies have been examined.
+
+### 12.5 Risk and Safeguards
+
+- [ ] Significant safety concerns have been reviewed.
+- [ ] Privacy and data-handling requirements have been considered.
+- [ ] Security requirements have been considered.
+- [ ] Legal and intellectual property concerns have been reviewed.
+- [ ] Appropriate safeguards and limitations have been documented.
+
+### 12.6 Maintenance and Long-Term Responsibility
+
+- [ ] Documentation and update responsibilities are understood.
+- [ ] A maintenance approach has been recorded.
+- [ ] A responsible handover or discontinuation approach has been considered.
+
+### 12.7 Readiness Findings
+
+**Outstanding requirements:**
+
+[List any incomplete requirements]
+
+**Additional conditions:**
+
+[Specify conditions that must be met]
+
+**Readiness assessment:**
+
+- [ ] Ready for a final development decision.
+- [ ] Further planning or revisions required.
+- [ ] Deferred pending additional information or resources.
+- [ ] Not suitable for development under current conditions.
+
+Completing this checklist does not itself approve development. The final decision must be separately recorded under CIVORYNTH's governance arrangements.
+
+## 13. Final Development Decision Record
+
+Complete this section only after the development-readiness assessment has been considered.
+
+### 13.1 Final Decision
+
+- [ ] **Approved for development**
+- [ ] **Returned for further planning or revisions**
+- [ ] **Deferred**
+- [ ] **Declined**
+- [ ] **Withdrawn**
+- [ ] **Other**
+
+### 13.2 Decision Reasoning
+
+[Explain the final decision and refer to the evaluation, readiness assessment, available resources, and any conditions]
+
+### 13.3 Approval Conditions
+
+[List any conditions that must be satisfied before development begins]
+
+### 13.4 Decision Record
+
+- **Decision maker or authorised body:**
+- **Decision date:**
+- **Decision reference or link:**
+- **Approved project lead or leadership arrangement, if applicable:**
+- **Confirmed project licence:**
+- **Next steps:**
+
+**Important distinction:**
+
+The evaluation recommendation and final development decision are separate records.
+
+An **Accept for further planning** recommendation allows planning to continue. Only a separately documented **Approved for development** decision authorises development to proceed under CIVORYNTH, subject to any recorded conditions.
+
+## 14. Review and Accountability
 
 - Evaluation should be fair and consistent.
 - Scores should be supported by clear explanations.
@@ -367,20 +591,24 @@ Select one recommendation:
 - Final decisions should follow CIVORYNTH's governance arrangements.
 - Evaluation records should be handled responsibly.
 - Reviewers should request clarification when evidence is insufficient.
+- Licensing requirements should be confirmed before project establishment or development.
+- Leadership and maintenance responsibilities should be agreed and recorded before development approval.
 
-The scorecard does not independently approve projects, allocate resources, or guarantee development.
+The scorecard does not independently approve projects, allocate resources, appoint project leaders, or guarantee development.
 
 Accepting a proposal for further planning does not constitute approval to begin development.
 
-## 11. Related Documents
+## 15. Related Documents
 
 - [Project Selection Criteria](PROJECT_SELECTION_CRITERIA.md)
 - [Project Proposal Template](PROJECT_PROPOSAL_TEMPLATE.md)
+- [Project Model](PROJECT_MODEL.md)
+- [Licensing Policy](LICENSING.md)
 - [Governance Policy](GOVERNANCE.md)
 - [Contributing Guidelines](CONTRIBUTING.md)
 - [Development Roadmap](ROADMAP.md)
 
-## 12. Review and Updates
+## 16. Review and Updates
 
 This scorecard may be revised as CIVORYNTH's project evaluation process develops.
 
