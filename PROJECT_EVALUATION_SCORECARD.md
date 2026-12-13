@@ -1,7 +1,7 @@
 # CIVORYNTH Project Evaluation Scorecard
 
 **Document status:** Updated  
-**Version:** 1.1  
+**Version:** 1.2  
 **Last updated:** December 2026
 
 ---
@@ -10,13 +10,13 @@
 
 This scorecard provides a consistent method for evaluating project proposals submitted to CIVORYNTH.
 
-It works alongside `PROJECT_SELECTION_CRITERIA.md` and helps reviewers assess proposals using defined criteria, available evidence, and documented reasoning.
+It works alongside `PROJECT_SELECTION_CRITERIA.md` and helps reviewers assess proposals using six defined criteria, available evidence, and documented reasoning.
 
-A score is a decision-support tool, not an automatic approval. The final recommendation should also consider significant risks, unresolved concerns, available resources, and CIVORYNTH's governance arrangements.
+A score is a decision-support tool, not an automatic approval. The final recommendation should also consider significant risks, unresolved concerns, prioritisation, available resources, and CIVORYNTH's governance arrangements.
 
 ## 2. Scoring Scale
 
-Each evaluation criterion receives a score from 1 to 5.
+Each of the six evaluation criteria receives a score from 1 to 5.
 
 | Score | Rating | Description |
 |---|---|---|
@@ -34,6 +34,7 @@ Each evaluation criterion receives a score from 1 to 5.
 - Do not award high scores simply because a proposal is ambitious or well presented.
 - If there is insufficient information to evaluate a criterion, record **Insufficient information** rather than automatically assigning a score of 1.
 - Identify what additional information or research is needed before scoring can be completed.
+- Apply the same scoring scale consistently across comparable proposals.
 
 > [!NOTE]
 > A score reflects the quality of the proposal and its supporting evidence at the time of evaluation. It does not guarantee that the project will achieve its intended outcomes.
@@ -51,18 +52,37 @@ Each evaluation criterion receives a score from 1 to 5.
 
 Before completing the evaluation, reviewers should examine the research supporting the proposal.
 
+The amount of research required should be proportionate to the project's complexity, potential impact, and risks.
+
 ### 4.1 Understanding the Problem
 
 - What specific problem or need does the project address?
 - Who experiences this problem?
 - How significant is the problem for the intended beneficiaries?
 - What evidence supports the existence of the problem?
+- Are the underlying causes sufficiently understood?
 
 **Research findings:**
 
 [Summarise relevant findings]
 
-### 4.2 Existing Solutions
+### 4.2 Understanding Beneficiaries
+
+- Who is expected to benefit from the project?
+- What are their needs, circumstances, and limitations?
+- Is there evidence that the proposed solution would be useful to them?
+- Have relevant feedback or perspectives been considered where practical?
+- Could the project unintentionally exclude or disadvantage certain groups?
+
+**Beneficiary research and findings:**
+
+[Summarise available information]
+
+**Unanswered questions:**
+
+[Identify missing information or perspectives]
+
+### 4.3 Existing Solutions
 
 - What solutions already exist?
 - Are there open-source projects addressing the same or similar problem?
@@ -78,7 +98,7 @@ Before completing the evaluation, reviewers should examine the research supporti
 
 [Explain what existing solutions do not adequately address]
 
-### 4.3 Evidence Quality
+### 4.4 Evidence Quality
 
 - Are the sources relevant and credible?
 - Are important claims supported by evidence?
@@ -94,9 +114,41 @@ Before completing the evaluation, reviewers should examine the research supporti
 
 [Describe limitations or uncertainties]
 
+### 4.5 Expected Outcomes and Measurement
+
+- Are the project's intended outcomes clearly defined?
+- Can progress or usefulness be evaluated?
+- Are appropriate measures available?
+- Can outcomes be assessed without collecting unnecessary personal information?
+- Can actual results be distinguished from assumptions or promotional claims?
+
+**Expected outcomes:**
+
+[Describe the intended results]
+
+**Possible measures of progress or usefulness:**
+
+[Identify reasonable ways to evaluate outcomes]
+
+### 4.6 Opportunity Cost and Prioritisation
+
+- Are there other proposals addressing more significant needs?
+- Would contributing to an existing project provide greater value?
+- Does this proposal justify the resources it would require?
+- Would selecting this project prevent CIVORYNTH from pursuing a more useful opportunity?
+- Is its proposed priority supported by clear reasoning?
+
+**Other opportunities considered:**
+
+[Identify relevant alternatives]
+
+**Prioritisation findings:**
+
+[Explain the reasoning]
+
 ## 5. Evaluation Criteria
 
-Each criterion receives a score from 1 to 5, with a brief explanation.
+Each of the six criteria receives a score from 1 to 5, accompanied by a brief explanation.
 
 ### 5.1 Beneficial Impact
 
@@ -108,6 +160,7 @@ Consider:
 - Could it provide meaningful value to individuals or communities?
 - Is its expected benefit clearly explained?
 - Is the potential impact supported by reasonable evidence?
+- Are its intended outcomes sufficiently clear?
 - Could the project produce unintended negative consequences?
 
 **Reviewer comments:**
@@ -136,9 +189,10 @@ Consider:
 Consider:
 
 - Can the project realistically be developed?
-- Are the required skills, tools, and resources available?
+- Are the required skills, tools, and resources available or reasonably obtainable?
 - Is the proposed scope manageable?
-- Are the technical requirements understood?
+- Are the technical requirements sufficiently understood?
+- Can the project be developed within realistic limitations?
 - Are there simpler or more practical alternatives?
 
 **Reviewer comments:**
@@ -156,6 +210,7 @@ Consider:
 - Are unnecessary barriers to participation avoided?
 - Is the project usable by its intended audience?
 - Have relevant language, usability, and compatibility considerations been examined?
+- Could financial, technical, or connectivity limitations prevent intended users from benefiting?
 
 **Reviewer comments:**
 
@@ -172,6 +227,8 @@ Consider:
 - Can identified risks be reasonably addressed?
 - Are appropriate safeguards and limitations documented?
 - Does the project avoid enabling foreseeable harmful uses?
+- Are data collection and processing justified and proportionate?
+- Are relevant responsibilities understood?
 
 **Reviewer comments:**
 
@@ -187,55 +244,8 @@ Consider:
 - Can it be maintained with available resources?
 - Is there a reasonable plan for documentation, updates, and future contributions?
 - Are ongoing operational requirements understood?
+- Are dependencies on external services or resources manageable?
 - Can maintenance responsibilities be handled realistically?
-
-**Reviewer comments:**
-
-[Explain the score]
-
-### 5.7 Understanding Beneficiaries
-
-**Score:** ___ / 5
-
-Consider:
-
-- Are the intended beneficiaries clearly identified?
-- Have their needs and circumstances been considered?
-- Is there evidence that the proposed solution would be useful to them?
-- Have relevant feedback or perspectives been collected where practical?
-- Could the project unintentionally exclude or disadvantage certain groups?
-
-**Reviewer comments:**
-
-[Explain the score and available evidence]
-
-### 5.8 Measurable Outcomes
-
-**Score:** ___ / 5
-
-Consider:
-
-- Are the project's intended outcomes clearly defined?
-- Can progress or usefulness be evaluated?
-- Are appropriate measures available?
-- Can outcomes be assessed without collecting unnecessary personal information?
-- Can actual results be distinguished from assumptions or promotional claims?
-
-**Reviewer comments:**
-
-[Explain the score]
-
-### 5.9 Opportunity Cost and Prioritisation
-
-**Score:** ___ / 5
-
-Consider:
-
-- Are there other proposals addressing more significant needs?
-- Would contributing to an existing project provide greater value?
-- Does this proposal justify the resources it would require?
-- Would selecting this project prevent CIVORYNTH from pursuing a more useful opportunity?
-- Is its proposed priority supported by clear reasoning?
 
 **Reviewer comments:**
 
@@ -251,23 +261,25 @@ Consider:
 | Accessibility and Inclusiveness | ___ / 5 |
 | Responsibility and Risk | ___ / 5 |
 | Sustainability and Long-Term Value | ___ / 5 |
-| Understanding Beneficiaries | ___ / 5 |
-| Measurable Outcomes | ___ / 5 |
-| Opportunity Cost and Prioritisation | ___ / 5 |
-| **Total** | **___ / 45** |
+| **Total** | **___ / 30** |
 
 **Evaluation completeness:**
 
-- [ ] All nine criteria have been evaluated.
+- [ ] All six criteria have valid scores.
 - [ ] Supporting explanations have been provided.
 - [ ] Research and evidence have been reviewed.
-- [ ] Any insufficient information has been documented.
+- [ ] Beneficiary needs and perspectives have been considered.
+- [ ] Expected outcomes and possible measures have been considered.
+- [ ] Opportunity cost and relevant alternatives have been considered.
+- [ ] Insufficient information has been documented.
 - [ ] Unresolved concerns have been identified.
 
-A total should only be calculated when all nine criteria have valid scores. If one or more criteria cannot yet be evaluated, record the assessment as incomplete.
+A total should only be calculated when all six criteria have valid scores. If one or more criteria cannot yet be evaluated, record the assessment as **Incomplete** and identify the additional information or research required.
 
 > [!IMPORTANT]
 > The total score helps organise evaluation but does not independently determine the final recommendation. A proposal with a high score may still be unsuitable if serious concerns remain unresolved.
+
+The scorecard does not establish automatic approval thresholds. Reviewers should explain how the scores and other findings support their recommendation.
 
 ## 7. Risk Assessment
 
@@ -308,6 +320,9 @@ Reviewers may also consider:
 - Availability of relevant skills and expertise.
 - Potential for future improvements.
 - Whether another approach could provide greater value.
+- Whether the proposal is ready for further planning.
+
+These considerations provide additional context for the recommendation. They are not separate scored criteria.
 
 **Additional comments:**
 
@@ -338,6 +353,10 @@ Select one recommendation:
 
 [Describe relevant resource requirements or limitations]
 
+**Prioritisation considerations:**
+
+[Explain how this proposal compares with other opportunities, where relevant]
+
 ## 10. Review and Accountability
 
 - Evaluation should be fair and consistent.
@@ -347,6 +366,7 @@ Select one recommendation:
 - Evidence and assumptions should be distinguished.
 - Final decisions should follow CIVORYNTH's governance arrangements.
 - Evaluation records should be handled responsibly.
+- Reviewers should request clarification when evidence is insufficient.
 
 The scorecard does not independently approve projects, allocate resources, or guarantee development.
 
