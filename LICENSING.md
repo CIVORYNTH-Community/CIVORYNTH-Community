@@ -2,8 +2,8 @@
 
 **Organisation:** CIVORYNTH  
 **Document:** Licensing Policy  
-**Version:** 1.0  
-**Status:** Initial policy
+**Version:** 1.1  
+**Status:** Updated licensing policy
 
 ## 1. Purpose
 
@@ -49,9 +49,17 @@ A project may choose another suitable licence when necessary.
 
 ## 6. Project-Specific Licensing
 
-Each CIVORYNTH project should clearly identify its licence.
+Each CIVORYNTH project must clearly identify its licence before it is formally established under the organisation.
 
 A project should include the appropriate licence file or files in its repository and explain any special licensing arrangements in its documentation.
+
+A licence may remain undecided during early research and planning. However, it must be selected and documented before any of the following:
+
+- The project is formally established as a CIVORYNTH project.
+- Contributions are accepted under the CIVORYNTH project.
+- Development begins as an established CIVORYNTH project.
+
+Projects officially hosted under CIVORYNTH must be open-source and use a recognised, clearly documented licence appropriate to their purpose.
 
 The organisation-wide default does not automatically override a project's explicitly stated licence.
 
@@ -72,7 +80,11 @@ Materials must not be presented as original CIVORYNTH work when they belong to s
 
 Contributors retain the rights they hold in their original work, subject to the licences and agreements that apply.
 
+Before submitting a contribution, contributors should be able to identify the licence under which the contribution will be distributed.
+
 By submitting a contribution, contributors agree that it may be distributed under the licence applicable to that project, provided that the contribution process clearly communicates this requirement.
+
+Contributors must have the necessary rights or permissions to submit their work under the applicable project licence.
 
 CIVORYNTH should not claim ownership of contributions without an appropriate legal basis or agreement.
 
@@ -93,9 +105,9 @@ Changes should be documented, explained, and communicated appropriately.
 
 ## 11. Current Status
 
-This is the initial licensing policy of CIVORYNTH.
+This is the updated licensing policy of CIVORYNTH.
 
-Specific projects may adopt different licences when their objectives and requirements justify doing so.
+Specific projects may adopt different licences when their objectives and requirements justify doing so, provided that the chosen licence meets CIVORYNTH's requirements.
 
 ---
 
