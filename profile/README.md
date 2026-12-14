@@ -50,21 +50,25 @@ We aim to respect individual rights, protect privacy, act transparently, and con
 
 ## Governance
 
-CIVORYNTH begins with a **hybrid governance model**.
+CIVORYNTH follows a **hybrid governance model**, combining initial founder coordination with opportunities for increasing community participation as the organisation grows.
 
 ### Initial stage
 
-The founder coordinates the organisation, establishes its foundations, maintains projects, and documents important decisions.
+The founder coordinates the organisation, establishes its foundations, and holds final decision-making responsibility for organisational matters. Important decisions and governance arrangements should be documented transparently.
 
-### Community development
+### Community participation
 
-As the community grows, contributors will have opportunities to participate in discussions, propose changes, review decisions, and take on responsibilities.
+Community members may contribute feedback, propose changes, participate in discussions, review decisions, and take on responsibilities. Their input will be considered, but participation does not automatically confer shared decision-making authority.
+
+Specific responsibilities may be delegated where appropriate, with clearly documented scope and accountability.
 
 ### Long-term direction
 
-We aim to develop transparent, documented, and increasingly community-led governance while maintaining clear accountability.
+CIVORYNTH aims to develop transparent, documented, and increasingly community-led governance as the organisation matures, while maintaining clear responsibilities and accountability.
 
-Governance arrangements will evolve as the organisation matures.
+Governance arrangements may evolve through documented amendments in accordance with the organisation's governance policy.
+
+For further details, see [GOVERNANCE.md](../GOVERNANCE.md).
 
 ## Open source and collaboration
 
@@ -82,11 +86,15 @@ CIVORYNTH intends to support projects across multiple areas of technology, educa
 
 Project repositories will be published here as they become ready for public development.
 
+No major project has been selected for development yet. We are establishing the organisation's foundations and evaluating potential project ideas.
+
 ## Community
 
 We believe meaningful progress comes from collaboration, mutual respect, and shared responsibility.
 
 Our community guidelines, contribution procedures, and governance policies are documented in our public organisational files.
+
+We welcome contributions in different forms, including software development, research, writing, documentation, testing, translation, accessibility improvements, and constructive feedback.
 
 ## A long-term commitment
 
