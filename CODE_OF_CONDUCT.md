@@ -2,8 +2,8 @@
 
 **Organisation:** CIVORYNTH  
 **Document:** Community Code of Conduct  
-**Version:** 1.0  
-**Status:** Initial policy
+**Version:** 1.1  
+**Status:** Revised initial policy
 
 ## 1. Purpose
 
@@ -98,7 +98,9 @@ Reports should be handled carefully and with appropriate confidentiality.
 
 Sensitive personal information should not be published in public issues or discussions.
 
-Until a dedicated reporting channel is established, concerns may be directed privately to the organisation's responsible coordinator through an available GitHub communication channel.
+Reports may be sent privately to CIVORYNTH at **civorynth.contact@gmail.com**. This contact address is intended for reporting concerns until a dedicated reporting channel is established.
+
+People submitting reports should avoid including unnecessary sensitive personal information. Information received should only be shared with those who need it to review or address the concern.
 
 ## 7. Review and Enforcement
 
@@ -118,6 +120,8 @@ The response should consider the seriousness, context, available evidence, and a
 
 Immediate protective action may be appropriate when there is a credible risk to participants or the organisation.
 
+Significant enforcement decisions should have a documented reason. Information about those decisions should be shared only as appropriate, with due regard for privacy and confidentiality.
+
 ## 8. Fairness and Accountability
 
 Conduct concerns should be handled without favouritism.
@@ -133,7 +137,11 @@ People responsible for reviewing reports should:
 
 Where practical, people directly involved in a complaint should not be the sole decision-makers responsible for resolving it.
 
-## 9. Good-Faith Participation
+If a report concerns the founder or the person normally responsible for reviewing reports, an uninvolved reviewer should be sought where one is available.
+
+If no independent reviewer is available, the organisation should be transparent about this limitation and take reasonable steps to handle the matter impartially.
+
+## 9. Good-Faith Participation and Reconsideration
 
 Participants should be able to raise genuine concerns, ask questions, disagree with decisions, and provide criticism without fear of retaliation.
 
@@ -142,6 +150,12 @@ Knowingly submitting false or deliberately misleading reports may itself constit
 However, a report should not be considered false simply because it cannot be independently verified or does not result in enforcement.
 
 Retaliation against someone for making a good-faith report is unacceptable.
+
+A participant affected by an enforcement decision may request reconsideration by explaining why they believe the decision should be reviewed.
+
+Where practical, reconsideration should be handled by someone who was not solely responsible for the original decision and has no relevant conflict of interest.
+
+A request for reconsideration does not automatically suspend an enforcement measure. The organisation should communicate the outcome where appropriate, while protecting confidential information.
 
 ## 10. Responsibilities of Maintainers and Organisers
 
@@ -153,6 +167,7 @@ People responsible for CIVORYNTH projects and activities are expected to:
 - Avoid abusing their responsibilities.
 - Protect confidential information.
 - Communicate significant enforcement decisions appropriately.
+- Consider conflicts of interest when reviewing concerns.
 
 Organisational responsibilities do not exempt anyone from this policy.
 
@@ -162,13 +177,13 @@ This Code of Conduct may be reviewed as CIVORYNTH grows.
 
 Amendments should explain the reason for the change and be documented appropriately.
 
-Future community governance arrangements may introduce additional procedures for reporting, reviewing, appeals, and moderation.
+Future community governance arrangements may introduce more detailed procedures for reporting, reviewing, appeals, and moderation.
 
 ## 12. Current Status
 
-This is the initial Code of Conduct for CIVORYNTH.
+This is the revised initial Code of Conduct for CIVORYNTH.
 
-It establishes behavioural expectations and initial enforcement principles.
+It establishes behavioural expectations, reporting arrangements, and initial enforcement principles.
 
 As the organisation develops, more detailed procedures and dedicated reporting arrangements may be introduced.
 
