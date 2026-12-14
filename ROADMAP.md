@@ -1,7 +1,7 @@
 # CIVORYNTH Development Roadmap
 
-**Document status:** Updated roadmap  
-**Version:** 1.1  
+**Document status:** Revised roadmap  
+**Version:** 1.2  
 **Last updated:** December 2026
 
 ---
@@ -68,13 +68,14 @@ Ongoing maintenance:
 - Keep organisational information accurate and up to date.
 - Review policies when practical experience identifies a need for improvement.
 - Ensure public documentation reflects actual organisational practices.
+- Review organisational settings and security arrangements as appropriate.
 
 **Completion criteria:**
 
 - Core organisational documents are publicly available.
 - The organisation's purpose and governance approach are clearly explained.
 - Basic expectations for contributors and community members are documented.
-- Initial organisational settings and security measures have been reviewed.
+- Initial organisational arrangements have been established and relevant settings have been reviewed.
 
 ### Stage 2: Research, discovery, and project preparation
 
@@ -101,39 +102,51 @@ Planned activities:
 
 Research should remain open to unexpected discoveries. CIVORYNTH should not select a project simply because it is technically interesting or popular.
 
+Project evaluation may result in a recommendation to accept a proposal for further planning, request revisions, defer it, or reject it. Acceptance for further planning does not constitute approval for development.
+
 **Completion criteria:**
 
 - Relevant problems and needs have been researched and documented.
 - Existing solutions and their limitations have been examined.
 - Potential opportunities are supported by sufficient evidence.
 - Project proposals have been evaluated consistently.
-- Any selected initial project has a clear purpose, intended audience, scope, and justification.
-- A realistic preparation and maintenance plan is available.
+- Promising proposals have a clear purpose, intended audience, scope, and justification.
+- Suitable proposals have progressed through further planning.
+- A realistic preparation and maintenance plan is available for proposals being considered for development.
 
-### Stage 3: Initial project development
+### Stage 3: Project approval and initial development
 
 **Status: Planned**
 
-Begin developing selected projects according to their approved plans.
+Progress suitable proposals through development-readiness assessment and the final development decision before beginning formal project development.
 
 Planned activities:
 
-- Establish project repositories and development structures.
-- Define project requirements and objectives.
+- Complete further planning for proposals accepted for that stage.
+- Define project requirements, objectives, scope, and intended outcomes.
+- Confirm project leadership and responsibility arrangements.
+- Assess technical feasibility and available resources.
+- Review licensing, intellectual property, privacy, security, accessibility, and safety requirements.
+- Establish realistic development and maintenance plans.
+- Conduct a development-readiness assessment.
+- Document the final development decision.
+- Establish approved projects according to the Project Model.
+- Create project repositories and development structures.
 - Develop initial working versions.
 - Write clear setup and usage documentation.
 - Conduct testing and resolve identified issues.
-- Review accessibility and usability.
-- Apply appropriate security and privacy practices.
-- Establish suitable licensing for each project.
-- Publish progress updates.
-- Gather feedback from potential users and contributors.
+- Publish progress updates and communicate limitations.
+
+A proposal must not enter formal development as an established CIVORYNTH project before the required approval and project establishment arrangements are complete.
 
 **Completion criteria:**
 
-- Selected projects have functional, documented development versions.
-- Important issues are tracked and reviewed.
-- Project status, limitations, and known risks are communicated honestly.
+- Projects entering development have received the required approval.
+- Project leadership and responsibilities are documented.
+- Appropriate licensing has been selected and documented.
+- Project scope, requirements, and maintenance expectations are clear.
+- Functional development versions are available where appropriate.
+- Important issues, limitations, and known risks are tracked and communicated.
 - Projects are ready for the next appropriate stage of testing or release.
 
 ### Stage 4: Public participation and improvement
@@ -222,6 +235,8 @@ Projects should be prioritised according to their usefulness, feasibility, evide
 
 A project should not be selected solely because it is popular, technically impressive, or easy to develop.
 
+Project recommendations, development-readiness assessments, and final development decisions should follow the procedures documented in the [Project Model](PROJECT_MODEL.md).
+
 ## 7. Progress tracking and transparency
 
 CIVORYNTH aims to communicate development progress honestly.
@@ -246,7 +261,11 @@ The organisation should distinguish between research findings, proposals, approv
 
 This roadmap operates alongside the [CIVORYNTH Governance Policy](GOVERNANCE.md).
 
-The founder coordinates initial development and prioritisation. As participation grows, community input and shared decision-making should increase in accordance with the governance framework.
+During the initial stage, the founder coordinates organisational development and holds final decision-making responsibility for organisational matters.
+
+Community feedback may be sought and considered, but participation does not automatically confer shared decision-making authority. Specific responsibilities may be delegated where appropriate and documented.
+
+As CIVORYNTH grows, community participation and shared decision-making may increase in accordance with the governance framework.
 
 Significant changes to the organisation's direction should be documented transparently.
 
